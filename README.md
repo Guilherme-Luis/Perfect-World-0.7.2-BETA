@@ -21,11 +21,13 @@
 - **Windows** (the 2005 client is a 32-bit Windows executable; tested on Windows 11).
 - **Python 3.10 or newer** on the PATH (`py` or `python`). The server only uses the standard library:
   nothing to install with `pip`.
-- **Your own copy of the 0.7.2 build 1137 public beta client**: the archive `完美世界公测客户端.zip` or the three
-  CD folders `PW_DISK1`, `PW_DISK2`, `PW_DISK3`. It is not distributed here. Every file can be checked against
-  [`tools/client_0.7.2_build1137.sha256`](tools/client_0.7.2_build1137.sha256) (SHA-256 of the 1,232 files
-  installed from the CDs; `elementclient.exe` =
-  `619163f5adda30c98ecb4b3eebf1bf3d44c4b7b0c618007a0d3b14d4cfe1cdc1`).
+- **The 0.7.2 build 1137 public beta client**: the archive `完美世界公测客户端.zip` or the three CD folders
+  `PW_DISK1`, `PW_DISK2`, `PW_DISK3`. A copy of the archive
+  is available through [Google Drive (download the ZIP)](https://drive.google.com/file/d/1FxkhdD93X7wQbbEgwUC-Slxqo_dqaJ_c/view)
+  (also see the [Google Drive folder](https://drive.google.com/drive/folders/1Ah94PJNWK1liorXksSdI0zTOjS6KStfF)).
+  Every installed file can be checked against [`tools/client_0.7.2_build1137.sha256`](tools/client_0.7.2_build1137.sha256),
+  which contains the SHA-256 hashes of the 1,232 original files installed from the CDs
+  (`elementclient.exe` = `619163f5adda30c98ecb4b3eebf1bf3d44c4b7b0c618007a0d3b14d4cfe1cdc1`).
 
 ## How to run
 
@@ -33,14 +35,22 @@
    ```
    git clone https://github.com/Guilherme-Luis/Perfect-World-0.7.2-BETA.git
    ```
-2. Put your copy of the client in the repository folder: the file **`完美世界公测客户端.zip`** (any `.zip` holding
-   `PW_DISK1/data1.cab` works) or the folders **`PW_DISK1`**, **`PW_DISK2`**, **`PW_DISK3`**.
+2. Download **`完美世界公测客户端.zip`** from the [Google Drive link](https://drive.google.com/file/d/1FxkhdD93X7wQbbEgwUC-Slxqo_dqaJ_c/view)
+   and place it in the repository folder. Alternatively, place the three extracted CD folders
+   **`PW_DISK1`**, **`PW_DISK2`** and **`PW_DISK3`** there. The ZIP must contain `PW_DISK1/data1.cab`.
 3. Double-click **`IniciarJogo.bat`** ("start game"). On the first run it:
-   - installs the client into `pw-2005` straight from the archive, without running the 2005 installer
-     (`tools/install_client.py`, about a minute), and checks every file against the SHA-256 list;
-   - prepares it for the local server and window mode (`tools/setup_client.py`, see
-     [Changes made to the client](#changes-made-to-the-client));
+   - installs the client into `pw-2005` directly from the ZIP or CD folders, without running the 2005 installer
+     and without extracting the ZIP first (`tools/install_client.py`). It typically takes about **40 seconds**;
+   - verifies all 1,232 installed files against the SHA-256 list in
+     [`tools/client_0.7.2_build1137.sha256`](tools/client_0.7.2_build1137.sha256);
+   - prepares the client for the local server and configures **windowed mode at 1024×768**
+     (`tools/setup_client.py`, see [Changes made to the client](#changes-made-to-the-client));
    - opens the server in its own window and starts the game.
+
+   You can run the file verification again at any time, without reinstalling the client:
+   ```
+   py -3 tools\\install_client.py --verify
+   ```
 4. On the beta notice click **确定** (OK). "Servidor Local" is already selected.
 5. Type any user name and password and click **进入游戏** (enter game): the account is created on the spot (the
    server accepts any password). Create a character with **创建角色**, type a name, **确定**, then **进入游戏**.
@@ -212,11 +222,12 @@ To check that an installed client still matches the CDs: `py -3 tools\install_cl
 
 ## Reverse-engineering findings
 
-**Client installer (`data1.cab` + `data2.cab` + `data3.cab`).** The three files are one continuous stream: a
-32-byte header (`u32` entry count, `u64` total size, `u32` number of cabs...), then every entry as
-`{wchar name[256], u32 type (0 folder, 1 file), u32 blocks}` followed, for files, by blocks of
-`{u32 compressed size, u32 original size (51,200), zlib data}`. `tools/install_client.py` reads it directly
-from the zip.
+**Client installer (`data1.cab` + `data2.cab` + `data3.cab`).** The three files form one continuous stream of
+entries compressed in zlib blocks. The stream starts with a 32-byte header (`u32` entry count, `u64` total size,
+`u32` number of cabs...), followed by entries in the form
+`{wchar name[256], u32 type (0 folder, 1 file), u32 blocks}`. File contents are stored in blocks containing
+`{u32 compressed size, u32 original size (51,200), zlib data}`. `tools/install_client.py` decodes this format
+directly from the ZIP, so there is no need to extract the archive or run the original 2005 installer.
 
 **`.pck` archives (Angelica Engine v2.0.2).** The end of the file holds the signatures `0xFDFDFEEE` and
 `0xF00DBEEF`. The file table offset is obfuscated with XOR `0xA8937462`. Each table entry has two sizes (XOR
