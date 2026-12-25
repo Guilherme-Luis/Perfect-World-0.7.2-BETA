@@ -1,0 +1,29 @@
+# Lista branca: o repositorio guarda so o codigo, os dados derivados e a documentacao deste estudo.
+# Arquivos do jogo (cliente 0.7.2, instaladores, VM e binarios do servidor 1.2.6) pertencem a
+# Beijing Perfect World e NAO entram no repositorio.
+/*
+!/.gitignore
+!/README.md
+!/IniciarJogo.bat
+!/IniciarServidor.bat
+!/RestaurarClienteOriginal.bat
+!/requirements-tools.txt
+!/server/
+!/tools/
+
+# servidor: dados de jogadores, logs e copias de seguranca ficam fora
+/server/data/pw.db*
+/server/data/*.bak
+/server/data/admin.txt
+/server/logs/
+/server/client_files/
+__pycache__/
+*.pyc
+
+# ferramentas: ambiente Python, VM e arquivos do 1.2.6 ficam fora
+/tools/venv/
+/tools/vm/
+/tools/ref126/
+/tools/re/*.pkl
+/tools/re/strings.txt
+/tools/re/zip_list.txt

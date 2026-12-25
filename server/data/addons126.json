@@ -1,0 +1,10890 @@
+{
+"_source": "1.2.6 gs InitAllAddon handlers (behaviour only); parameters come from the 0.7.2 EQUIPMENT_ADDON list",
+"addons": {
+"216": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"defense"
+]
+},
+"217": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"defense"
+]
+},
+"218": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"defense"
+]
+},
+"219": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"defense"
+]
+},
+"220": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"defense"
+]
+},
+"221": {
+"kind": "EPSA_EQ_addon",
+"gen": "pct_normal",
+"prop": "item_pct_defense"
+},
+"222": {
+"kind": "EPSA_EQ_addon",
+"gen": "pct_normal",
+"prop": "item_pct_defense"
+},
+"223": {
+"kind": "EPSA_EQ_addon",
+"gen": "pct_normal",
+"prop": "item_pct_defense"
+},
+"224": {
+"kind": "EPSA_EQ_addon",
+"gen": "pct_normal",
+"prop": "item_pct_defense"
+},
+"225": {
+"kind": "EPSA_EQ_addon",
+"gen": "pct_normal",
+"prop": "item_pct_defense"
+},
+"226": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+0
+]
+},
+"227": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+0
+]
+},
+"228": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+0
+]
+},
+"229": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+0
+]
+},
+"230": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+0
+]
+},
+"231": {
+"kind": "item_armor_scale_enhance_resistance",
+"gen": "float"
+},
+"232": {
+"kind": "item_armor_scale_enhance_resistance",
+"gen": "float"
+},
+"233": {
+"kind": "item_armor_scale_enhance_resistance",
+"gen": "float"
+},
+"234": {
+"kind": "item_armor_scale_enhance_resistance",
+"gen": "float"
+},
+"235": {
+"kind": "item_armor_scale_enhance_resistance",
+"gen": "float"
+},
+"236": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+1
+]
+},
+"237": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+1
+]
+},
+"238": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+1
+]
+},
+"239": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+1
+]
+},
+"240": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+1
+]
+},
+"241": {
+"kind": "item_armor_scale_enhance_resistance",
+"gen": "float"
+},
+"242": {
+"kind": "item_armor_scale_enhance_resistance",
+"gen": "float"
+},
+"243": {
+"kind": "item_armor_scale_enhance_resistance",
+"gen": "float"
+},
+"244": {
+"kind": "item_armor_scale_enhance_resistance",
+"gen": "float"
+},
+"245": {
+"kind": "item_armor_scale_enhance_resistance",
+"gen": "float"
+},
+"246": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+3
+]
+},
+"247": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+3
+]
+},
+"248": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+3
+]
+},
+"249": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+3
+]
+},
+"250": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+3
+]
+},
+"251": {
+"kind": "item_armor_scale_enhance_resistance",
+"gen": "float"
+},
+"252": {
+"kind": "item_armor_scale_enhance_resistance",
+"gen": "float"
+},
+"253": {
+"kind": "item_armor_scale_enhance_resistance",
+"gen": "float"
+},
+"254": {
+"kind": "item_armor_scale_enhance_resistance",
+"gen": "float"
+},
+"255": {
+"kind": "item_armor_scale_enhance_resistance",
+"gen": "float"
+},
+"256": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+4
+]
+},
+"257": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+4
+]
+},
+"258": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+4
+]
+},
+"259": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+4
+]
+},
+"260": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+4
+]
+},
+"261": {
+"kind": "item_armor_scale_enhance_resistance",
+"gen": "float"
+},
+"262": {
+"kind": "item_armor_scale_enhance_resistance",
+"gen": "float"
+},
+"263": {
+"kind": "item_armor_scale_enhance_resistance",
+"gen": "float"
+},
+"264": {
+"kind": "item_armor_scale_enhance_resistance",
+"gen": "float"
+},
+"265": {
+"kind": "item_armor_scale_enhance_resistance",
+"gen": "float"
+},
+"266": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"hp_enhance"
+]
+},
+"267": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"hp_enhance"
+]
+},
+"268": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"hp_enhance"
+]
+},
+"269": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"hp_enhance"
+]
+},
+"270": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"hp_enhance"
+]
+},
+"271": {
+"kind": "IA_EA_ESS_SCALE",
+"gen": "float"
+},
+"272": {
+"kind": "IA_EA_ESS_SCALE",
+"gen": "float"
+},
+"273": {
+"kind": "IA_EA_ESS_SCALE",
+"gen": "float"
+},
+"274": {
+"kind": "IA_EA_ESS_SCALE",
+"gen": "float"
+},
+"275": {
+"kind": "IA_EA_ESS_SCALE",
+"gen": "float"
+},
+"276": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"mp_enhance"
+]
+},
+"277": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"mp_enhance"
+]
+},
+"278": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"mp_enhance"
+]
+},
+"279": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"mp_enhance"
+]
+},
+"280": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"mp_enhance"
+]
+},
+"281": {
+"kind": "IA_EA_ESS_SCALE",
+"gen": "float"
+},
+"282": {
+"kind": "IA_EA_ESS_SCALE",
+"gen": "float"
+},
+"283": {
+"kind": "IA_EA_ESS_SCALE",
+"gen": "float"
+},
+"284": {
+"kind": "IA_EA_ESS_SCALE",
+"gen": "float"
+},
+"285": {
+"kind": "IA_EA_ESS_SCALE",
+"gen": "float"
+},
+"286": {
+"kind": "enhance_speed_addon",
+"gen": "pct",
+"prop": [
+"pct_walk_speed",
+"pct_run_speed"
+]
+},
+"287": {
+"kind": "enhance_speed_addon",
+"gen": "pct",
+"prop": [
+"pct_walk_speed",
+"pct_run_speed"
+]
+},
+"288": {
+"kind": "enhance_speed_addon",
+"gen": "pct",
+"prop": [
+"pct_walk_speed",
+"pct_run_speed"
+]
+},
+"289": {
+"kind": "enhance_speed_addon",
+"gen": "pct",
+"prop": [
+"pct_walk_speed",
+"pct_run_speed"
+]
+},
+"290": {
+"kind": "enhance_speed_addon",
+"gen": "pct",
+"prop": [
+"pct_walk_speed",
+"pct_run_speed"
+]
+},
+"291": {
+"kind": "EPSA_EQ_addon",
+"gen": "pct_normal",
+"prop": "item_pct_armor"
+},
+"292": {
+"kind": "EPSA_EQ_addon",
+"gen": "pct_normal",
+"prop": "item_pct_armor"
+},
+"293": {
+"kind": "EPSA_EQ_addon",
+"gen": "pct_normal",
+"prop": "item_pct_armor"
+},
+"294": {
+"kind": "EPSA_EQ_addon",
+"gen": "pct_normal",
+"prop": "item_pct_armor"
+},
+"295": {
+"kind": "EPSA_EQ_addon",
+"gen": "pct_normal",
+"prop": "item_pct_armor"
+},
+"296": {
+"kind": "enhance_durability_addon",
+"gen": "copy",
+"ess": [
+"*",
+"dur_scale"
+]
+},
+"297": {
+"kind": "enhance_durability_addon",
+"gen": "copy",
+"ess": [
+"*",
+"dur_scale"
+]
+},
+"298": {
+"kind": "enhance_durability_addon",
+"gen": "copy",
+"ess": [
+"*",
+"dur_scale"
+]
+},
+"299": {
+"kind": "enhance_durability_addon",
+"gen": "copy",
+"ess": [
+"*",
+"dur_scale"
+]
+},
+"300": {
+"kind": "enhance_durability_addon",
+"gen": "copy",
+"ess": [
+"*",
+"dur_scale"
+]
+},
+"301": {
+"kind": "reduce_require_addon",
+"gen": "float"
+},
+"302": {
+"kind": "reduce_require_addon",
+"gen": "float"
+},
+"303": {
+"kind": "reduce_require_addon",
+"gen": "float"
+},
+"304": {
+"kind": "reduce_require_addon",
+"gen": "float"
+},
+"305": {
+"kind": "reduce_require_addon",
+"gen": "float"
+},
+"306": {
+"kind": "item_armor_enhance_all_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+"all"
+]
+},
+"307": {
+"kind": "item_armor_enhance_all_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+"all"
+]
+},
+"308": {
+"kind": "item_armor_enhance_all_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+"all"
+]
+},
+"309": {
+"kind": "item_armor_enhance_all_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+"all"
+]
+},
+"310": {
+"kind": "item_armor_enhance_all_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+"all"
+]
+},
+"311": {
+"kind": "EPSA_addon",
+"gen": "pct",
+"prop": "pct_damage_reduce"
+},
+"312": {
+"kind": "EPSA_addon",
+"gen": "pct",
+"prop": "pct_damage_reduce"
+},
+"313": {
+"kind": "EPSA_addon",
+"gen": "pct",
+"prop": "pct_damage_reduce"
+},
+"314": {
+"kind": "EPSA_addon",
+"gen": "pct",
+"prop": "pct_damage_reduce"
+},
+"315": {
+"kind": "EPSA_addon",
+"gen": "pct",
+"prop": "pct_damage_reduce"
+},
+"316": {
+"kind": "item_armor_specific_addon",
+"gen": "copy"
+},
+"317": {
+"kind": "item_armor_specific_addon",
+"gen": "copy"
+},
+"318": {
+"kind": "item_armor_specific_addon",
+"gen": "copy"
+},
+"319": {
+"kind": "item_armor_specific_addon",
+"gen": "copy"
+},
+"320": {
+"kind": "item_armor_specific_addon",
+"gen": "copy"
+},
+"321": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "hp_gen"
+},
+"322": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "hp_gen"
+},
+"323": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "hp_gen"
+},
+"324": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "hp_gen"
+},
+"325": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "hp_gen"
+},
+"326": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "mp_gen"
+},
+"327": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "mp_gen"
+},
+"328": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "mp_gen"
+},
+"329": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "mp_gen"
+},
+"330": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "mp_gen"
+},
+"331": {
+"kind": "enhance_attack_speed_addon",
+"gen": "x20",
+"prop": "attack_speed",
+"sign": -1
+},
+"332": {
+"kind": "reduce_cast_time_addon",
+"gen": "pct"
+},
+"333": {
+"kind": "reduce_cast_time_addon",
+"gen": "pct"
+},
+"334": {
+"kind": "reduce_cast_time_addon",
+"gen": "pct"
+},
+"335": {
+"kind": "reduce_cast_time_addon",
+"gen": "pct"
+},
+"336": {
+"kind": "item_addon_random",
+"gen": "copy"
+},
+"337": {
+"kind": "enhance_attack_speed_addon",
+"gen": "x20",
+"prop": "attack_speed",
+"sign": -1
+},
+"338": {
+"kind": "enhance_attack_speed_addon",
+"gen": "x20",
+"prop": "attack_speed",
+"sign": -1
+},
+"339": {
+"kind": "enhance_attack_speed_addon",
+"gen": "x20",
+"prop": "attack_speed",
+"sign": -1
+},
+"341": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"damage"
+]
+},
+"342": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"damage"
+]
+},
+"343": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"damage"
+]
+},
+"344": {
+"kind": "item_decoration_scale_enhance_damage",
+"gen": "copy"
+},
+"345": {
+"kind": "item_decoration_specific_damage_addon",
+"gen": "copy"
+},
+"346": {
+"kind": "item_decoration_specific_damage_addon",
+"gen": "copy"
+},
+"347": {
+"kind": "item_decoration_specific_damage_addon",
+"gen": "copy"
+},
+"348": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"magic"
+]
+},
+"349": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"magic"
+]
+},
+"350": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"magic"
+]
+},
+"351": {
+"kind": "item_decoration_scale_enhance_magic_damage",
+"gen": "copy"
+},
+"352": {
+"kind": "item_decoration_specific_magic_damage_addon",
+"gen": "copy"
+},
+"353": {
+"kind": "item_decoration_specific_magic_damage_addon",
+"gen": "copy"
+},
+"354": {
+"kind": "item_decoration_specific_magic_damage_addon",
+"gen": "copy"
+},
+"355": {
+"kind": "enhance_attack_speed_addon",
+"gen": "x20",
+"prop": "attack_speed",
+"sign": -1
+},
+"356": {
+"kind": "EPSA_addon",
+"gen": "pct",
+"prop": "pct_crit"
+},
+"357": {
+"kind": "EPSA_addon",
+"gen": "pct",
+"prop": "pct_crit"
+},
+"358": {
+"kind": "EPSA_addon",
+"gen": "pct",
+"prop": "pct_crit"
+},
+"359": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"defense"
+]
+},
+"360": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"defense"
+]
+},
+"361": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"defense"
+]
+},
+"362": {
+"kind": "EPSA_addon",
+"gen": "pct",
+"prop": "pct_damage_reduce"
+},
+"363": {
+"kind": "EPSA_addon",
+"gen": "pct",
+"prop": "pct_damage_reduce"
+},
+"364": {
+"kind": "EPSA_addon",
+"gen": "pct",
+"prop": "pct_damage_reduce"
+},
+"365": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+0
+]
+},
+"366": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+0
+]
+},
+"367": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+0
+]
+},
+"368": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+1
+]
+},
+"369": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+1
+]
+},
+"370": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+1
+]
+},
+"371": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+2
+]
+},
+"372": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+2
+]
+},
+"373": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+2
+]
+},
+"374": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+3
+]
+},
+"375": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+3
+]
+},
+"376": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+3
+]
+},
+"377": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+4
+]
+},
+"378": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+4
+]
+},
+"379": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+4
+]
+},
+"380": {
+"kind": "item_decoration_enhance_all_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+"all"
+]
+},
+"381": {
+"kind": "item_decoration_enhance_all_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+"all"
+]
+},
+"382": {
+"kind": "item_decoration_enhance_all_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+"all"
+]
+},
+"383": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "hp_gen"
+},
+"384": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "mp_gen"
+},
+"385": {
+"kind": "empty_addon",
+"gen": "copy"
+},
+"386": {
+"kind": "empty_addon",
+"gen": "copy"
+},
+"387": {
+"kind": "EPSA_addon",
+"gen": "pct",
+"prop": "pct_max_hp"
+},
+"388": {
+"kind": "EPSA_addon",
+"gen": "pct",
+"prop": "pct_max_mp"
+},
+"389": {
+"kind": "EPSA_addon",
+"gen": "pct",
+"prop": "pct_attack"
+},
+"390": {
+"kind": "EPSA_addon",
+"gen": "pct",
+"prop": "pct_attack"
+},
+"391": {
+"kind": "EPSA_addon",
+"gen": "pct",
+"prop": "pct_attack"
+},
+"392": {
+"kind": "EPSA_EQ_addon",
+"gen": "pct",
+"prop": "item_pct_armor"
+},
+"393": {
+"kind": "EPSA_EQ_addon",
+"gen": "pct",
+"prop": "item_pct_armor"
+},
+"394": {
+"kind": "EPSA_EQ_addon",
+"gen": "pct",
+"prop": "item_pct_armor"
+},
+"403": {
+"kind": "empty_addon",
+"gen": "copy"
+},
+"404": {
+"kind": "EPSA_addon",
+"gen": "pct",
+"prop": "pct_exp"
+},
+"405": {
+"kind": "EPSA_addon",
+"gen": "pct",
+"prop": "pct_exp"
+},
+"406": {
+"kind": "EPSA_addon",
+"gen": "pct",
+"prop": "pct_exp"
+},
+"407": {
+"kind": "enhance_durability_addon",
+"gen": "copy",
+"ess": [
+"*",
+"dur_scale"
+]
+},
+"408": {
+"kind": "enhance_durability_addon",
+"gen": "copy",
+"ess": [
+"*",
+"dur_scale"
+]
+},
+"409": {
+"kind": "enhance_durability_addon",
+"gen": "copy",
+"ess": [
+"*",
+"dur_scale"
+]
+},
+"410": {
+"kind": "item_addon_random",
+"gen": "copy"
+},
+"411": {
+"kind": "enhance_weapon_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_both"
+]
+},
+"412": {
+"kind": "enhance_weapon_max_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_high"
+]
+},
+"413": {
+"kind": "enhance_weapon_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_both"
+]
+},
+"414": {
+"kind": "enhance_weapon_max_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_high"
+]
+},
+"415": {
+"kind": "enhance_weapon_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_both"
+]
+},
+"416": {
+"kind": "enhance_weapon_max_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_high"
+]
+},
+"417": {
+"kind": "EPSA_EQ_addon",
+"gen": "pct",
+"prop": "item_pct_damage"
+},
+"418": {
+"kind": "EPSA_EQ_addon",
+"gen": "pct",
+"prop": "item_pct_damage"
+},
+"419": {
+"kind": "EPSA_EQ_addon",
+"gen": "pct",
+"prop": "item_pct_damage"
+},
+"420": {
+"kind": "enhance_weapon_speed_addon",
+"gen": "x20",
+"ess": [
+"weapon",
+"speed_sub"
+]
+},
+"421": {
+"kind": "enhance_weapon_speed_addon",
+"gen": "x20",
+"ess": [
+"weapon",
+"speed_sub"
+]
+},
+"422": {
+"kind": "enhance_weapon_magic_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"magic_both"
+]
+},
+"423": {
+"kind": "enhance_weapon_max_magic_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"magic_high"
+]
+},
+"424": {
+"kind": "item_armor_scale_enhance_resistance",
+"gen": "float"
+},
+"425": {
+"kind": "item_armor_scale_enhance_resistance",
+"gen": "float"
+},
+"426": {
+"kind": "item_armor_scale_enhance_resistance",
+"gen": "float"
+},
+"427": {
+"kind": "item_armor_scale_enhance_resistance",
+"gen": "float"
+},
+"428": {
+"kind": "item_armor_scale_enhance_resistance",
+"gen": "float"
+},
+"429": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+2
+]
+},
+"430": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+2
+]
+},
+"431": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+2
+]
+},
+"432": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+2
+]
+},
+"433": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+2
+]
+},
+"434": {
+"kind": "enhance_weapon_magic_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"magic_both"
+]
+},
+"435": {
+"kind": "enhance_weapon_max_magic_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"magic_high"
+]
+},
+"436": {
+"kind": "enhance_weapon_magic_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"magic_both"
+]
+},
+"437": {
+"kind": "enhance_weapon_max_magic_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"magic_high"
+]
+},
+"438": {
+"kind": "EPSA_EQ_addon",
+"gen": "pct",
+"prop": "item_pct_magic"
+},
+"439": {
+"kind": "EPSA_EQ_addon",
+"gen": "pct",
+"prop": "item_pct_magic"
+},
+"440": {
+"kind": "EPSA_EQ_addon",
+"gen": "pct",
+"prop": "item_pct_magic"
+},
+"441": {
+"kind": "reduce_cast_time_addon",
+"gen": "pct"
+},
+"442": {
+"kind": "reduce_cast_time_addon",
+"gen": "pct"
+},
+"443": {
+"kind": "reduce_cast_time_addon",
+"gen": "pct"
+},
+"444": {
+"kind": "reduce_cast_time_addon",
+"gen": "pct"
+},
+"445": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"446": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"447": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"448": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"449": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"450": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"451": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"452": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"453": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"454": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"455": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"456": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"457": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"458": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"459": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"460": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"461": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"462": {
+"kind": "EPSA_addon",
+"gen": "pct",
+"prop": "pct_attack"
+},
+"463": {
+"kind": "EPSA_addon",
+"gen": "pct",
+"prop": "pct_attack"
+},
+"464": {
+"kind": "EPSA_addon",
+"gen": "pct",
+"prop": "pct_attack"
+},
+"465": {
+"kind": "enhance_durability_addon",
+"gen": "copy",
+"ess": [
+"*",
+"dur_scale"
+]
+},
+"466": {
+"kind": "reduce_require_addon",
+"gen": "float"
+},
+"467": {
+"kind": "enhance_durability_addon",
+"gen": "copy",
+"ess": [
+"*",
+"dur_scale"
+]
+},
+"468": {
+"kind": "reduce_require_addon",
+"gen": "float"
+},
+"469": {
+"kind": "enhance_durability_addon",
+"gen": "copy",
+"ess": [
+"*",
+"dur_scale"
+]
+},
+"470": {
+"kind": "reduce_require_addon",
+"gen": "float"
+},
+"471": {
+"kind": "enhance_weapon_attack_range",
+"gen": "copy",
+"ess": [
+"weapon",
+"range_add"
+]
+},
+"472": {
+"kind": "item_addon_random",
+"gen": "copy"
+},
+"473": {
+"kind": "EPSA_addon",
+"gen": "pct",
+"prop": "pct_crit"
+},
+"474": {
+"kind": "EPSA_addon",
+"gen": "pct",
+"prop": "pct_crit"
+},
+"475": {
+"kind": "EPSA_addon",
+"gen": "pct",
+"prop": "pct_crit"
+},
+"476": {
+"kind": "enhance_damage_addon",
+"gen": "copy"
+},
+"477": {
+"kind": "EPSA_EQ_addon",
+"gen": "copy",
+"prop": "defense"
+},
+"478": {
+"kind": "enhance_damage_addon",
+"gen": "copy"
+},
+"479": {
+"kind": "EPSA_EQ_addon",
+"gen": "copy",
+"prop": "defense"
+},
+"481": {
+"kind": "enhance_damage_addon",
+"gen": "copy"
+},
+"482": {
+"kind": "EPSA_EQ_addon",
+"gen": "copy",
+"prop": "defense"
+},
+"483": {
+"kind": "enhance_magic_damage_addon",
+"gen": "copy"
+},
+"484": {
+"kind": "enhance_all_resistance_addon",
+"gen": "copy"
+},
+"485": {
+"kind": "enhance_magic_damage_addon",
+"gen": "copy"
+},
+"486": {
+"kind": "enhance_all_resistance_addon",
+"gen": "copy"
+},
+"488": {
+"kind": "enhance_magic_damage_addon",
+"gen": "copy"
+},
+"489": {
+"kind": "enhance_all_resistance_addon",
+"gen": "copy"
+},
+"490": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "attack"
+},
+"491": {
+"kind": "EPSA_EQ_addon",
+"gen": "copy",
+"prop": "armor"
+},
+"492": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "attack"
+},
+"493": {
+"kind": "EPSA_EQ_addon",
+"gen": "copy",
+"prop": "armor"
+},
+"494": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "attack"
+},
+"495": {
+"kind": "EPSA_EQ_addon",
+"gen": "copy",
+"prop": "armor"
+},
+"497": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "max_hp"
+},
+"498": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "max_hp"
+},
+"499": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "max_hp"
+},
+"500": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "max_mp"
+},
+"501": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "max_mp"
+},
+"502": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "max_mp"
+},
+"512": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+0,
+3,
+"add"
+]
+},
+"513": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+1,
+0,
+"add"
+]
+},
+"514": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+2,
+4,
+"add"
+]
+},
+"515": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+3,
+2,
+"add"
+]
+},
+"516": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+4,
+1,
+"add"
+]
+},
+"517": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+0,
+3,
+"add"
+]
+},
+"518": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+1,
+0,
+"add"
+]
+},
+"519": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+2,
+4,
+"add"
+]
+},
+"520": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+3,
+2,
+"add"
+]
+},
+"521": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+4,
+1,
+"add"
+]
+},
+"522": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+0,
+3,
+"add"
+]
+},
+"523": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+1,
+0,
+"add"
+]
+},
+"524": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+2,
+4,
+"add"
+]
+},
+"525": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+3,
+2,
+"add"
+]
+},
+"526": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+4,
+1,
+"add"
+]
+},
+"527": {
+"kind": "item_armor_enhance_resistance_addon",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+0,
+3,
+"scale"
+]
+},
+"528": {
+"kind": "item_armor_enhance_resistance_addon",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+0,
+3,
+"scale"
+]
+},
+"529": {
+"kind": "item_armor_enhance_resistance_addon",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+0,
+3,
+"scale"
+]
+},
+"530": {
+"kind": "item_armor_enhance_resistance_addon",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+0,
+3,
+"scale"
+]
+},
+"531": {
+"kind": "item_armor_enhance_resistance_addon",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+0,
+3,
+"scale"
+]
+},
+"532": {
+"kind": "item_armor_enhance_resistance_addon",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+1,
+0,
+"scale"
+]
+},
+"533": {
+"kind": "item_armor_enhance_resistance_addon",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+1,
+0,
+"scale"
+]
+},
+"534": {
+"kind": "item_armor_enhance_resistance_addon",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+1,
+0,
+"scale"
+]
+},
+"535": {
+"kind": "item_armor_enhance_resistance_addon",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+1,
+0,
+"scale"
+]
+},
+"536": {
+"kind": "item_armor_enhance_resistance_addon",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+1,
+0,
+"scale"
+]
+},
+"537": {
+"kind": "item_armor_enhance_resistance_addon",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+2,
+4,
+"scale"
+]
+},
+"538": {
+"kind": "item_armor_enhance_resistance_addon",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+2,
+4,
+"scale"
+]
+},
+"539": {
+"kind": "item_armor_enhance_resistance_addon",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+2,
+4,
+"scale"
+]
+},
+"540": {
+"kind": "item_armor_enhance_resistance_addon",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+2,
+4,
+"scale"
+]
+},
+"541": {
+"kind": "item_armor_enhance_resistance_addon",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+2,
+4,
+"scale"
+]
+},
+"542": {
+"kind": "item_armor_enhance_resistance_addon",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+3,
+2,
+"scale"
+]
+},
+"543": {
+"kind": "item_armor_enhance_resistance_addon",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+3,
+2,
+"scale"
+]
+},
+"544": {
+"kind": "item_armor_enhance_resistance_addon",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+3,
+2,
+"scale"
+]
+},
+"545": {
+"kind": "item_armor_enhance_resistance_addon",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+3,
+2,
+"scale"
+]
+},
+"546": {
+"kind": "item_armor_enhance_resistance_addon",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+3,
+2,
+"scale"
+]
+},
+"547": {
+"kind": "item_armor_enhance_resistance_addon",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+4,
+1,
+"scale"
+]
+},
+"548": {
+"kind": "item_armor_enhance_resistance_addon",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+4,
+1,
+"scale"
+]
+},
+"549": {
+"kind": "item_armor_enhance_resistance_addon",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+4,
+1,
+"scale"
+]
+},
+"550": {
+"kind": "item_armor_enhance_resistance_addon",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+4,
+1,
+"scale"
+]
+},
+"551": {
+"kind": "item_armor_enhance_resistance_addon",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+4,
+1,
+"scale"
+]
+},
+"553": {
+"kind": "enhance_damage_addon",
+"gen": "copy"
+},
+"554": {
+"kind": "enhance_damage_addon",
+"gen": "copy"
+},
+"555": {
+"kind": "enhance_damage_addon",
+"gen": "copy"
+},
+"556": {
+"kind": "enhance_damage_addon",
+"gen": "copy"
+},
+"557": {
+"kind": "EPSA_EQ_addon",
+"gen": "copy",
+"prop": "defense"
+},
+"558": {
+"kind": "EPSA_EQ_addon",
+"gen": "copy",
+"prop": "defense"
+},
+"559": {
+"kind": "EPSA_EQ_addon",
+"gen": "copy",
+"prop": "defense"
+},
+"560": {
+"kind": "EPSA_EQ_addon",
+"gen": "copy",
+"prop": "defense"
+},
+"561": {
+"kind": "enhance_magic_damage_addon",
+"gen": "copy"
+},
+"562": {
+"kind": "enhance_magic_damage_addon",
+"gen": "copy"
+},
+"563": {
+"kind": "enhance_magic_damage_addon",
+"gen": "copy"
+},
+"564": {
+"kind": "enhance_magic_damage_addon",
+"gen": "copy"
+},
+"565": {
+"kind": "enhance_all_resistance_addon",
+"gen": "copy"
+},
+"566": {
+"kind": "enhance_all_resistance_addon",
+"gen": "copy"
+},
+"567": {
+"kind": "enhance_all_resistance_addon",
+"gen": "copy"
+},
+"568": {
+"kind": "enhance_all_resistance_addon",
+"gen": "copy"
+},
+"569": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "attack"
+},
+"570": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "attack"
+},
+"571": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "attack"
+},
+"572": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "attack"
+},
+"573": {
+"kind": "EPSA_EQ_addon",
+"gen": "copy",
+"prop": "armor"
+},
+"574": {
+"kind": "EPSA_EQ_addon",
+"gen": "copy",
+"prop": "armor"
+},
+"575": {
+"kind": "EPSA_EQ_addon",
+"gen": "copy",
+"prop": "armor"
+},
+"576": {
+"kind": "EPSA_EQ_addon",
+"gen": "copy",
+"prop": "armor"
+},
+"577": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "max_hp"
+},
+"578": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "max_hp"
+},
+"579": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "max_hp"
+},
+"580": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "max_hp"
+},
+"581": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "max_mp"
+},
+"582": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "max_mp"
+},
+"583": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "max_mp"
+},
+"584": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "max_mp"
+},
+"585": {
+"kind": "EPSA_addon",
+"gen": "pct",
+"prop": "pct_crit"
+},
+"586": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"damage"
+]
+},
+"587": {
+"kind": "item_decoration_specific_damage_addon",
+"gen": "copy"
+},
+"588": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"magic"
+]
+},
+"589": {
+"kind": "item_decoration_specific_magic_damage_addon",
+"gen": "copy"
+},
+"590": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"defense"
+]
+},
+"591": {
+"kind": "EPSA_addon",
+"gen": "pct",
+"prop": "pct_crit"
+},
+"592": {
+"kind": "item_armor_enhance_resistance_addon_2",
+"gen": "normal2",
+"ess": [
+"armor",
+"res_pair",
+0,
+3,
+"add"
+]
+},
+"593": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"armor"
+]
+},
+"594": {
+"kind": "reduce_cast_time_addon",
+"gen": "pct"
+},
+"595": {
+"kind": "reduce_cast_time_addon",
+"gen": "pct"
+},
+"596": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"armor"
+]
+},
+"597": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"armor"
+]
+},
+"598": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"defense"
+]
+},
+"599": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"defense"
+]
+},
+"600": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"defense"
+]
+},
+"601": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"defense"
+]
+},
+"602": {
+"kind": "item_armor_enhance_resistance_addon_2",
+"gen": "normal2",
+"ess": [
+"armor",
+"res_pair",
+0,
+3,
+"add"
+]
+},
+"603": {
+"kind": "item_armor_enhance_resistance_addon_2",
+"gen": "normal2",
+"ess": [
+"armor",
+"res_pair",
+0,
+3,
+"add"
+]
+},
+"604": {
+"kind": "item_armor_enhance_resistance_addon_2",
+"gen": "normal2",
+"ess": [
+"armor",
+"res_pair",
+0,
+3,
+"add"
+]
+},
+"605": {
+"kind": "item_armor_enhance_resistance_addon_2",
+"gen": "normal2",
+"ess": [
+"armor",
+"res_pair",
+0,
+3,
+"add"
+]
+},
+"606": {
+"kind": "item_armor_enhance_resistance_addon_2",
+"gen": "normal2",
+"ess": [
+"armor",
+"res_pair",
+1,
+0,
+"add"
+]
+},
+"607": {
+"kind": "item_armor_enhance_resistance_addon_2",
+"gen": "normal2",
+"ess": [
+"armor",
+"res_pair",
+1,
+0,
+"add"
+]
+},
+"608": {
+"kind": "item_armor_enhance_resistance_addon_2",
+"gen": "normal2",
+"ess": [
+"armor",
+"res_pair",
+1,
+0,
+"add"
+]
+},
+"609": {
+"kind": "item_armor_enhance_resistance_addon_2",
+"gen": "normal2",
+"ess": [
+"armor",
+"res_pair",
+1,
+0,
+"add"
+]
+},
+"610": {
+"kind": "item_armor_enhance_resistance_addon_2",
+"gen": "normal2",
+"ess": [
+"armor",
+"res_pair",
+1,
+0,
+"add"
+]
+},
+"611": {
+"kind": "item_armor_enhance_resistance_addon_2",
+"gen": "normal2",
+"ess": [
+"armor",
+"res_pair",
+2,
+4,
+"add"
+]
+},
+"612": {
+"kind": "item_armor_enhance_resistance_addon_2",
+"gen": "normal2",
+"ess": [
+"armor",
+"res_pair",
+2,
+4,
+"add"
+]
+},
+"613": {
+"kind": "item_armor_enhance_resistance_addon_2",
+"gen": "normal2",
+"ess": [
+"armor",
+"res_pair",
+2,
+4,
+"add"
+]
+},
+"614": {
+"kind": "item_armor_enhance_resistance_addon_2",
+"gen": "normal2",
+"ess": [
+"armor",
+"res_pair",
+2,
+4,
+"add"
+]
+},
+"615": {
+"kind": "item_armor_enhance_resistance_addon_2",
+"gen": "normal2",
+"ess": [
+"armor",
+"res_pair",
+2,
+4,
+"add"
+]
+},
+"616": {
+"kind": "item_armor_enhance_resistance_addon_2",
+"gen": "normal2",
+"ess": [
+"armor",
+"res_pair",
+3,
+2,
+"add"
+]
+},
+"617": {
+"kind": "item_armor_enhance_resistance_addon_2",
+"gen": "normal2",
+"ess": [
+"armor",
+"res_pair",
+3,
+2,
+"add"
+]
+},
+"618": {
+"kind": "item_armor_enhance_resistance_addon_2",
+"gen": "normal2",
+"ess": [
+"armor",
+"res_pair",
+3,
+2,
+"add"
+]
+},
+"619": {
+"kind": "item_armor_enhance_resistance_addon_2",
+"gen": "normal2",
+"ess": [
+"armor",
+"res_pair",
+3,
+2,
+"add"
+]
+},
+"620": {
+"kind": "item_armor_enhance_resistance_addon_2",
+"gen": "normal2",
+"ess": [
+"armor",
+"res_pair",
+3,
+2,
+"add"
+]
+},
+"621": {
+"kind": "item_armor_enhance_resistance_addon_2",
+"gen": "normal2",
+"ess": [
+"armor",
+"res_pair",
+4,
+1,
+"add"
+]
+},
+"622": {
+"kind": "item_armor_enhance_resistance_addon_2",
+"gen": "normal2",
+"ess": [
+"armor",
+"res_pair",
+4,
+1,
+"add"
+]
+},
+"623": {
+"kind": "item_armor_enhance_resistance_addon_2",
+"gen": "normal2",
+"ess": [
+"armor",
+"res_pair",
+4,
+1,
+"add"
+]
+},
+"624": {
+"kind": "item_armor_enhance_resistance_addon_2",
+"gen": "normal2",
+"ess": [
+"armor",
+"res_pair",
+4,
+1,
+"add"
+]
+},
+"625": {
+"kind": "item_armor_enhance_resistance_addon_2",
+"gen": "normal2",
+"ess": [
+"armor",
+"res_pair",
+4,
+1,
+"add"
+]
+},
+"626": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"hp_enhance"
+]
+},
+"627": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"hp_enhance"
+]
+},
+"628": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"hp_enhance"
+]
+},
+"629": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"hp_enhance"
+]
+},
+"630": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"hp_enhance"
+]
+},
+"631": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"mp_enhance"
+]
+},
+"632": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"mp_enhance"
+]
+},
+"633": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"mp_enhance"
+]
+},
+"634": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"mp_enhance"
+]
+},
+"635": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"mp_enhance"
+]
+},
+"636": {
+"kind": "enhance_speed_addon_point",
+"gen": "copy",
+"prop": [
+"walk_speed",
+"run_speed"
+],
+"float": true
+},
+"637": {
+"kind": "enhance_speed_addon_point",
+"gen": "copy",
+"prop": [
+"walk_speed",
+"run_speed"
+],
+"float": true
+},
+"638": {
+"kind": "enhance_speed_addon_point",
+"gen": "copy",
+"prop": [
+"walk_speed",
+"run_speed"
+],
+"float": true
+},
+"639": {
+"kind": "enhance_speed_addon_point",
+"gen": "copy",
+"prop": [
+"walk_speed",
+"run_speed"
+],
+"float": true
+},
+"640": {
+"kind": "enhance_speed_addon_point",
+"gen": "copy",
+"prop": [
+"walk_speed",
+"run_speed"
+],
+"float": true
+},
+"641": {
+"kind": "EPSA_EQ_addon",
+"gen": "normal",
+"prop": "armor"
+},
+"642": {
+"kind": "EPSA_EQ_addon",
+"gen": "normal",
+"prop": "armor"
+},
+"643": {
+"kind": "EPSA_EQ_addon",
+"gen": "normal",
+"prop": "armor"
+},
+"644": {
+"kind": "EPSA_EQ_addon",
+"gen": "normal",
+"prop": "armor"
+},
+"645": {
+"kind": "EPSA_EQ_addon",
+"gen": "normal",
+"prop": "armor"
+},
+"652": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"defense"
+]
+},
+"653": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"defense"
+]
+},
+"654": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"defense"
+]
+},
+"655": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"defense"
+]
+},
+"656": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"defense"
+]
+},
+"657": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"defense"
+]
+},
+"658": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"defense"
+]
+},
+"659": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"defense"
+]
+},
+"660": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"defense"
+]
+},
+"661": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"defense"
+]
+},
+"662": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"armor"
+]
+},
+"663": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"armor"
+]
+},
+"664": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"armor"
+]
+},
+"665": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"armor"
+]
+},
+"666": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"armor"
+]
+},
+"667": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"armor"
+]
+},
+"668": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"armor"
+]
+},
+"669": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"armor"
+]
+},
+"670": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"armor"
+]
+},
+"671": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"armor"
+]
+},
+"672": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage0"
+},
+"673": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance0"
+},
+"674": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage0"
+},
+"675": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance0"
+},
+"676": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+0,
+3,
+"add"
+]
+},
+"677": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+0,
+3,
+"add"
+]
+},
+"678": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+0,
+3,
+"add"
+]
+},
+"679": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+0,
+3,
+"add"
+]
+},
+"680": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+0,
+3,
+"add"
+]
+},
+"681": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+0,
+3,
+"add"
+]
+},
+"682": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+0,
+3,
+"add"
+]
+},
+"683": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+0,
+3,
+"add"
+]
+},
+"684": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+0,
+3,
+"add"
+]
+},
+"685": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+0,
+3,
+"add"
+]
+},
+"686": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+0,
+3,
+"add"
+]
+},
+"687": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage0"
+},
+"688": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance0"
+},
+"689": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage0"
+},
+"690": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance0"
+},
+"691": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage0"
+},
+"692": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance0"
+},
+"693": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+1,
+0,
+"add"
+]
+},
+"694": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+1,
+0,
+"add"
+]
+},
+"695": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+1,
+0,
+"add"
+]
+},
+"696": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+1,
+0,
+"add"
+]
+},
+"698": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+1,
+0,
+"add"
+]
+},
+"699": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+1,
+0,
+"add"
+]
+},
+"700": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+1,
+0,
+"add"
+]
+},
+"701": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+1,
+0,
+"add"
+]
+},
+"706": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage1"
+},
+"707": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+1,
+0,
+"add"
+]
+},
+"708": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+1,
+0,
+"add"
+]
+},
+"709": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+1,
+0,
+"add"
+]
+},
+"710": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+2,
+4,
+"add"
+]
+},
+"711": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+2,
+4,
+"add"
+]
+},
+"712": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+2,
+4,
+"add"
+]
+},
+"713": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+2,
+4,
+"add"
+]
+},
+"714": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+2,
+4,
+"add"
+]
+},
+"715": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+2,
+4,
+"add"
+]
+},
+"716": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+2,
+4,
+"add"
+]
+},
+"717": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+2,
+4,
+"add"
+]
+},
+"718": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+2,
+4,
+"add"
+]
+},
+"719": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+2,
+4,
+"add"
+]
+},
+"720": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+2,
+4,
+"add"
+]
+},
+"721": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance1"
+},
+"722": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+3,
+2,
+"add"
+]
+},
+"723": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+3,
+2,
+"add"
+]
+},
+"724": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+3,
+2,
+"add"
+]
+},
+"725": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+3,
+2,
+"add"
+]
+},
+"726": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+3,
+2,
+"add"
+]
+},
+"727": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+3,
+2,
+"add"
+]
+},
+"728": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+3,
+2,
+"add"
+]
+},
+"729": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+3,
+2,
+"add"
+]
+},
+"730": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+3,
+2,
+"add"
+]
+},
+"731": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+3,
+2,
+"add"
+]
+},
+"732": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+3,
+2,
+"add"
+]
+},
+"733": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+4,
+1,
+"add"
+]
+},
+"734": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+4,
+1,
+"add"
+]
+},
+"735": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+4,
+1,
+"add"
+]
+},
+"736": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+4,
+1,
+"add"
+]
+},
+"737": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+4,
+1,
+"add"
+]
+},
+"738": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+4,
+1,
+"add"
+]
+},
+"739": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+4,
+1,
+"add"
+]
+},
+"740": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage1"
+},
+"741": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+4,
+1,
+"add"
+]
+},
+"742": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+4,
+1,
+"add"
+]
+},
+"743": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+4,
+1,
+"add"
+]
+},
+"744": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+4,
+1,
+"add"
+]
+},
+"745": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance1"
+},
+"746": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage1"
+},
+"747": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance1"
+},
+"748": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage1"
+},
+"749": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance1"
+},
+"750": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage1"
+},
+"751": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance1"
+},
+"753": {
+"kind": "enhance_weapon_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_both"
+]
+},
+"754": {
+"kind": "enhance_weapon_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_both"
+]
+},
+"755": {
+"kind": "enhance_weapon_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_both"
+]
+},
+"756": {
+"kind": "enhance_weapon_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_both"
+]
+},
+"757": {
+"kind": "enhance_weapon_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_both"
+]
+},
+"758": {
+"kind": "enhance_weapon_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_both"
+]
+},
+"759": {
+"kind": "enhance_weapon_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_both"
+]
+},
+"760": {
+"kind": "enhance_weapon_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_both"
+]
+},
+"761": {
+"kind": "enhance_weapon_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_both"
+]
+},
+"762": {
+"kind": "enhance_weapon_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_both"
+]
+},
+"763": {
+"kind": "enhance_weapon_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_both"
+]
+},
+"764": {
+"kind": "enhance_weapon_max_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_high"
+]
+},
+"765": {
+"kind": "enhance_weapon_max_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_high"
+]
+},
+"766": {
+"kind": "enhance_weapon_max_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_high"
+]
+},
+"767": {
+"kind": "enhance_weapon_max_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_high"
+]
+},
+"768": {
+"kind": "enhance_weapon_max_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_high"
+]
+},
+"769": {
+"kind": "enhance_weapon_max_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_high"
+]
+},
+"770": {
+"kind": "enhance_weapon_max_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_high"
+]
+},
+"771": {
+"kind": "enhance_weapon_max_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_high"
+]
+},
+"772": {
+"kind": "enhance_weapon_max_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_high"
+]
+},
+"773": {
+"kind": "enhance_weapon_max_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_high"
+]
+},
+"774": {
+"kind": "enhance_weapon_max_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_high"
+]
+},
+"775": {
+"kind": "EPSA_EQ_addon",
+"gen": "pct_normal",
+"prop": "item_pct_damage"
+},
+"776": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage0"
+},
+"777": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance0"
+},
+"778": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage0"
+},
+"779": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance0"
+},
+"780": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage1"
+},
+"781": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance1"
+},
+"782": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage1"
+},
+"783": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance1"
+},
+"784": {
+"kind": "enhance_weapon_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_both"
+]
+},
+"785": {
+"kind": "enhance_weapon_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_both"
+]
+},
+"786": {
+"kind": "enhance_weapon_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_both"
+]
+},
+"787": {
+"kind": "enhance_weapon_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_both"
+]
+},
+"788": {
+"kind": "enhance_weapon_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_both"
+]
+},
+"789": {
+"kind": "enhance_weapon_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_both"
+]
+},
+"790": {
+"kind": "enhance_weapon_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_both"
+]
+},
+"791": {
+"kind": "enhance_weapon_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_both"
+]
+},
+"792": {
+"kind": "enhance_weapon_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_both"
+]
+},
+"793": {
+"kind": "enhance_weapon_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_both"
+]
+},
+"794": {
+"kind": "enhance_weapon_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_both"
+]
+},
+"795": {
+"kind": "enhance_weapon_max_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_high"
+]
+},
+"796": {
+"kind": "enhance_weapon_max_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_high"
+]
+},
+"797": {
+"kind": "enhance_weapon_max_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_high"
+]
+},
+"798": {
+"kind": "enhance_weapon_max_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_high"
+]
+},
+"799": {
+"kind": "enhance_weapon_max_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_high"
+]
+},
+"800": {
+"kind": "enhance_weapon_max_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_high"
+]
+},
+"801": {
+"kind": "enhance_weapon_max_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_high"
+]
+},
+"802": {
+"kind": "enhance_weapon_max_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_high"
+]
+},
+"803": {
+"kind": "enhance_weapon_max_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_high"
+]
+},
+"804": {
+"kind": "enhance_weapon_max_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_high"
+]
+},
+"805": {
+"kind": "enhance_weapon_max_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_high"
+]
+},
+"808": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance2"
+},
+"809": {
+"kind": "enhance_weapon_magic_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"magic_both"
+]
+},
+"810": {
+"kind": "enhance_weapon_magic_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"magic_both"
+]
+},
+"811": {
+"kind": "enhance_weapon_magic_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"magic_both"
+]
+},
+"812": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage2"
+},
+"813": {
+"kind": "enhance_weapon_magic_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"magic_both"
+]
+},
+"814": {
+"kind": "enhance_weapon_magic_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"magic_both"
+]
+},
+"815": {
+"kind": "enhance_weapon_magic_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"magic_both"
+]
+},
+"816": {
+"kind": "enhance_weapon_magic_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"magic_both"
+]
+},
+"817": {
+"kind": "enhance_weapon_magic_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"magic_both"
+]
+},
+"818": {
+"kind": "enhance_weapon_magic_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"magic_both"
+]
+},
+"819": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage2"
+},
+"820": {
+"kind": "enhance_weapon_magic_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"magic_both"
+]
+},
+"821": {
+"kind": "enhance_weapon_magic_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"magic_both"
+]
+},
+"822": {
+"kind": "enhance_weapon_max_magic_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"magic_high"
+]
+},
+"823": {
+"kind": "enhance_weapon_max_magic_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"magic_high"
+]
+},
+"824": {
+"kind": "enhance_weapon_max_magic_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"magic_high"
+]
+},
+"825": {
+"kind": "enhance_weapon_max_magic_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"magic_high"
+]
+},
+"826": {
+"kind": "enhance_weapon_max_magic_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"magic_high"
+]
+},
+"827": {
+"kind": "enhance_weapon_max_magic_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"magic_high"
+]
+},
+"828": {
+"kind": "enhance_weapon_max_magic_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"magic_high"
+]
+},
+"829": {
+"kind": "enhance_weapon_max_magic_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"magic_high"
+]
+},
+"830": {
+"kind": "enhance_weapon_max_magic_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"magic_high"
+]
+},
+"831": {
+"kind": "enhance_weapon_max_magic_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"magic_high"
+]
+},
+"832": {
+"kind": "enhance_weapon_max_magic_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"magic_high"
+]
+},
+"833": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance2"
+},
+"834": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage2"
+},
+"835": {
+"kind": "EPSA_EQ_addon",
+"gen": "pct_normal",
+"prop": "item_pct_magic"
+},
+"836": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance2"
+},
+"837": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage2"
+},
+"838": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance2"
+},
+"839": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage2"
+},
+"840": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance2"
+},
+"841": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage2"
+},
+"842": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance2"
+},
+"843": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage2"
+},
+"844": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance2"
+},
+"845": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage3"
+},
+"846": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance3"
+},
+"847": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage3"
+},
+"848": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"damage"
+]
+},
+"849": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"damage"
+]
+},
+"850": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"damage"
+]
+},
+"851": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance3"
+},
+"852": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"damage"
+]
+},
+"853": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage3"
+},
+"854": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance3"
+},
+"855": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"damage"
+]
+},
+"856": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage3"
+},
+"857": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"damage"
+]
+},
+"858": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"damage"
+]
+},
+"859": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"damage"
+]
+},
+"860": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"damage"
+]
+},
+"861": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance3"
+},
+"862": {
+"kind": "item_decoration_specific_damage_addon",
+"gen": "copy"
+},
+"863": {
+"kind": "item_decoration_specific_damage_addon",
+"gen": "copy"
+},
+"864": {
+"kind": "item_decoration_specific_damage_addon",
+"gen": "copy"
+},
+"865": {
+"kind": "item_decoration_specific_damage_addon",
+"gen": "copy"
+},
+"866": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage3"
+},
+"867": {
+"kind": "item_decoration_specific_damage_addon",
+"gen": "copy"
+},
+"868": {
+"kind": "item_decoration_specific_damage_addon",
+"gen": "copy"
+},
+"869": {
+"kind": "item_decoration_specific_damage_addon",
+"gen": "copy"
+},
+"870": {
+"kind": "item_decoration_specific_damage_addon",
+"gen": "copy"
+},
+"871": {
+"kind": "item_decoration_specific_damage_addon",
+"gen": "copy"
+},
+"872": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance3"
+},
+"873": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage3"
+},
+"874": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance3"
+},
+"875": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage3"
+},
+"876": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance3"
+},
+"877": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage4"
+},
+"878": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance4"
+},
+"879": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage4"
+},
+"880": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance4"
+},
+"881": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage4"
+},
+"882": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance4"
+},
+"883": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage4"
+},
+"884": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance4"
+},
+"885": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"magic"
+]
+},
+"886": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"magic"
+]
+},
+"887": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"magic"
+]
+},
+"888": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage4"
+},
+"889": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"magic"
+]
+},
+"890": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"magic"
+]
+},
+"891": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"magic"
+]
+},
+"892": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"magic"
+]
+},
+"893": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"magic"
+]
+},
+"894": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance4"
+},
+"895": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"magic"
+]
+},
+"896": {
+"kind": "item_decoration_specific_magic_damage_addon",
+"gen": "copy"
+},
+"897": {
+"kind": "item_decoration_specific_magic_damage_addon",
+"gen": "copy"
+},
+"898": {
+"kind": "item_decoration_specific_magic_damage_addon",
+"gen": "copy"
+},
+"899": {
+"kind": "item_decoration_specific_magic_damage_addon",
+"gen": "copy"
+},
+"900": {
+"kind": "item_decoration_specific_magic_damage_addon",
+"gen": "copy"
+},
+"901": {
+"kind": "item_decoration_specific_magic_damage_addon",
+"gen": "copy"
+},
+"902": {
+"kind": "item_decoration_specific_magic_damage_addon",
+"gen": "copy"
+},
+"903": {
+"kind": "item_decoration_specific_magic_damage_addon",
+"gen": "copy"
+},
+"904": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage4"
+},
+"905": {
+"kind": "item_decoration_specific_magic_damage_addon",
+"gen": "copy"
+},
+"906": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance4"
+},
+"907": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage4"
+},
+"908": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance4"
+},
+"909": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"defense"
+]
+},
+"910": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"defense"
+]
+},
+"911": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"defense"
+]
+},
+"912": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"defense"
+]
+},
+"913": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"defense"
+]
+},
+"914": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"defense"
+]
+},
+"915": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"defense"
+]
+},
+"916": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"defense"
+]
+},
+"917": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"defense"
+]
+},
+"918": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"defense"
+]
+},
+"919": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"defense"
+]
+},
+"920": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"armor"
+]
+},
+"921": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"armor"
+]
+},
+"922": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"armor"
+]
+},
+"923": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"armor"
+]
+},
+"924": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"armor"
+]
+},
+"925": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"armor"
+]
+},
+"926": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"armor"
+]
+},
+"927": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"armor"
+]
+},
+"928": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"armor"
+]
+},
+"929": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"armor"
+]
+},
+"930": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"armor"
+]
+},
+"931": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+0,
+3,
+"add"
+]
+},
+"932": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+0,
+3,
+"add"
+]
+},
+"933": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+0,
+3,
+"add"
+]
+},
+"934": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+0,
+3,
+"add"
+]
+},
+"935": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+0,
+3,
+"add"
+]
+},
+"936": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+0,
+3,
+"add"
+]
+},
+"937": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+0,
+3,
+"add"
+]
+},
+"938": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+0,
+3,
+"add"
+]
+},
+"939": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+0,
+3,
+"add"
+]
+},
+"940": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+0,
+3,
+"add"
+]
+},
+"941": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+0,
+3,
+"add"
+]
+},
+"942": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+1,
+0,
+"add"
+]
+},
+"943": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+1,
+0,
+"add"
+]
+},
+"944": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+1,
+0,
+"add"
+]
+},
+"945": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+1,
+0,
+"add"
+]
+},
+"946": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+1,
+0,
+"add"
+]
+},
+"947": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+1,
+0,
+"add"
+]
+},
+"948": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+1,
+0,
+"add"
+]
+},
+"949": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+1,
+0,
+"add"
+]
+},
+"950": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+1,
+0,
+"add"
+]
+},
+"951": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+1,
+0,
+"add"
+]
+},
+"952": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+1,
+0,
+"add"
+]
+},
+"953": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+4,
+1,
+"add"
+]
+},
+"954": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+4,
+1,
+"add"
+]
+},
+"955": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+4,
+1,
+"add"
+]
+},
+"956": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+4,
+1,
+"add"
+]
+},
+"957": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+4,
+1,
+"add"
+]
+},
+"958": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+4,
+1,
+"add"
+]
+},
+"959": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+4,
+1,
+"add"
+]
+},
+"960": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+4,
+1,
+"add"
+]
+},
+"961": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+4,
+1,
+"add"
+]
+},
+"962": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+4,
+1,
+"add"
+]
+},
+"963": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+4,
+1,
+"add"
+]
+},
+"964": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+2,
+4,
+"add"
+]
+},
+"965": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+2,
+4,
+"add"
+]
+},
+"966": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+2,
+4,
+"add"
+]
+},
+"967": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+2,
+4,
+"add"
+]
+},
+"968": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+2,
+4,
+"add"
+]
+},
+"969": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+2,
+4,
+"add"
+]
+},
+"970": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+2,
+4,
+"add"
+]
+},
+"971": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+2,
+4,
+"add"
+]
+},
+"972": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+2,
+4,
+"add"
+]
+},
+"973": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+2,
+4,
+"add"
+]
+},
+"974": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+2,
+4,
+"add"
+]
+},
+"975": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+3,
+2,
+"add"
+]
+},
+"976": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+3,
+2,
+"add"
+]
+},
+"977": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+3,
+2,
+"add"
+]
+},
+"978": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+3,
+2,
+"add"
+]
+},
+"979": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+3,
+2,
+"add"
+]
+},
+"980": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+3,
+2,
+"add"
+]
+},
+"981": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+3,
+2,
+"add"
+]
+},
+"982": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+3,
+2,
+"add"
+]
+},
+"983": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+3,
+2,
+"add"
+]
+},
+"984": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+3,
+2,
+"add"
+]
+},
+"985": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+3,
+2,
+"add"
+]
+},
+"986": {
+"kind": "enhance_weapon_max_magic_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"magic_high"
+]
+},
+"987": {
+"kind": "enhance_weapon_max_magic_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"magic_high"
+]
+},
+"988": {
+"kind": "enhance_weapon_max_magic_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"magic_high"
+]
+},
+"989": {
+"kind": "enhance_weapon_max_magic_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"magic_high"
+]
+},
+"990": {
+"kind": "enhance_weapon_magic_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"magic_both"
+]
+},
+"991": {
+"kind": "enhance_weapon_magic_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"magic_both"
+]
+},
+"992": {
+"kind": "enhance_weapon_magic_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"magic_both"
+]
+},
+"993": {
+"kind": "enhance_weapon_magic_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"magic_both"
+]
+},
+"994": {
+"kind": "enhance_weapon_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_both"
+]
+},
+"995": {
+"kind": "enhance_weapon_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_both"
+]
+},
+"996": {
+"kind": "enhance_weapon_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_both"
+]
+},
+"997": {
+"kind": "enhance_weapon_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_both"
+]
+},
+"998": {
+"kind": "enhance_weapon_max_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_high"
+]
+},
+"999": {
+"kind": "enhance_weapon_max_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_high"
+]
+},
+"1000": {
+"kind": "enhance_weapon_max_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_high"
+]
+},
+"1001": {
+"kind": "enhance_weapon_max_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_high"
+]
+},
+"1002": {
+"kind": "enhance_weapon_max_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_high"
+]
+},
+"1003": {
+"kind": "enhance_weapon_max_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_high"
+]
+},
+"1004": {
+"kind": "enhance_weapon_max_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_high"
+]
+},
+"1005": {
+"kind": "enhance_weapon_max_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_high"
+]
+},
+"1006": {
+"kind": "enhance_weapon_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_both"
+]
+},
+"1007": {
+"kind": "enhance_weapon_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_both"
+]
+},
+"1008": {
+"kind": "enhance_weapon_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_both"
+]
+},
+"1009": {
+"kind": "enhance_weapon_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_both"
+]
+},
+"1010": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"damage"
+]
+},
+"1011": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"damage"
+]
+},
+"1012": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"damage"
+]
+},
+"1013": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"damage"
+]
+},
+"1014": {
+"kind": "item_decoration_specific_damage_addon",
+"gen": "copy"
+},
+"1015": {
+"kind": "item_decoration_specific_damage_addon",
+"gen": "copy"
+},
+"1016": {
+"kind": "item_decoration_specific_damage_addon",
+"gen": "copy"
+},
+"1017": {
+"kind": "item_decoration_specific_damage_addon",
+"gen": "copy"
+},
+"1018": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"magic"
+]
+},
+"1019": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"magic"
+]
+},
+"1020": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"magic"
+]
+},
+"1022": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"magic"
+]
+},
+"1023": {
+"kind": "item_decoration_specific_magic_damage_addon",
+"gen": "copy"
+},
+"1024": {
+"kind": "item_decoration_specific_magic_damage_addon",
+"gen": "copy"
+},
+"1025": {
+"kind": "item_decoration_specific_magic_damage_addon",
+"gen": "copy"
+},
+"1026": {
+"kind": "item_decoration_specific_magic_damage_addon",
+"gen": "copy"
+},
+"1027": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"defense"
+]
+},
+"1028": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"defense"
+]
+},
+"1029": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"defense"
+]
+},
+"1030": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"defense"
+]
+},
+"1031": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"armor"
+]
+},
+"1032": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"armor"
+]
+},
+"1033": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"armor"
+]
+},
+"1034": {
+"kind": "IA_ED_ESS",
+"gen": "normal",
+"ess": [
+"decoration",
+"armor"
+]
+},
+"1035": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+0,
+3,
+"add"
+]
+},
+"1036": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+0,
+3,
+"add"
+]
+},
+"1037": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+0,
+3,
+"add"
+]
+},
+"1038": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+0,
+3,
+"add"
+]
+},
+"1039": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+1,
+0,
+"add"
+]
+},
+"1040": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+1,
+0,
+"add"
+]
+},
+"1041": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+1,
+0,
+"add"
+]
+},
+"1042": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+1,
+0,
+"add"
+]
+},
+"1043": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+4,
+1,
+"add"
+]
+},
+"1044": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+4,
+1,
+"add"
+]
+},
+"1045": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+4,
+1,
+"add"
+]
+},
+"1046": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+4,
+1,
+"add"
+]
+},
+"1047": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+2,
+4,
+"add"
+]
+},
+"1048": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+2,
+4,
+"add"
+]
+},
+"1049": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+2,
+4,
+"add"
+]
+},
+"1050": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+2,
+4,
+"add"
+]
+},
+"1051": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+3,
+2,
+"add"
+]
+},
+"1052": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+3,
+2,
+"add"
+]
+},
+"1053": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+3,
+2,
+"add"
+]
+},
+"1054": {
+"kind": "item_decoration_magic_resistance_addon",
+"gen": "copy",
+"ess": [
+"decoration",
+"res_pair",
+3,
+2,
+"add"
+]
+},
+"1055": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"defense"
+]
+},
+"1056": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"defense"
+]
+},
+"1057": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"defense"
+]
+},
+"1058": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"defense"
+]
+},
+"1059": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"armor"
+]
+},
+"1060": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"armor"
+]
+},
+"1061": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"armor"
+]
+},
+"1062": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"armor"
+]
+},
+"1063": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+0,
+3,
+"add"
+]
+},
+"1064": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+0,
+3,
+"add"
+]
+},
+"1065": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+0,
+3,
+"add"
+]
+},
+"1066": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+0,
+3,
+"add"
+]
+},
+"1067": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+1,
+0,
+"add"
+]
+},
+"1068": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+1,
+0,
+"add"
+]
+},
+"1069": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+1,
+0,
+"add"
+]
+},
+"1070": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+1,
+0,
+"add"
+]
+},
+"1071": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+2,
+4,
+"add"
+]
+},
+"1072": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+2,
+4,
+"add"
+]
+},
+"1073": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+2,
+4,
+"add"
+]
+},
+"1074": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+2,
+4,
+"add"
+]
+},
+"1075": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+3,
+2,
+"add"
+]
+},
+"1076": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+3,
+2,
+"add"
+]
+},
+"1077": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+3,
+2,
+"add"
+]
+},
+"1078": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+3,
+2,
+"add"
+]
+},
+"1079": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+4,
+1,
+"add"
+]
+},
+"1080": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+4,
+1,
+"add"
+]
+},
+"1081": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+4,
+1,
+"add"
+]
+},
+"1082": {
+"kind": "item_armor_enhance_resistance_addon_3",
+"gen": "copy",
+"ess": [
+"armor",
+"res_pair",
+4,
+1,
+"add"
+]
+},
+"1084": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "str"
+},
+"1085": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "str"
+},
+"1086": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "str"
+},
+"1087": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "str"
+},
+"1088": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "agi"
+},
+"1089": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "agi"
+},
+"1090": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "agi"
+},
+"1091": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "agi"
+},
+"1092": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "agi"
+},
+"1093": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "eng"
+},
+"1094": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "eng"
+},
+"1095": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "eng"
+},
+"1096": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "eng"
+},
+"1097": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "eng"
+},
+"1098": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "str"
+},
+"1099": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "vit"
+},
+"1100": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "vit"
+},
+"1101": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "vit"
+},
+"1102": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "vit"
+},
+"1103": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "vit"
+},
+"1104": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "str"
+},
+"1105": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "str"
+},
+"1106": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "str"
+},
+"1107": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "str"
+},
+"1108": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "str"
+},
+"1109": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "agi"
+},
+"1110": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "agi"
+},
+"1111": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "agi"
+},
+"1112": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "agi"
+},
+"1113": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "agi"
+},
+"1114": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "eng"
+},
+"1115": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "eng"
+},
+"1116": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "eng"
+},
+"1117": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "eng"
+},
+"1118": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "eng"
+},
+"1119": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "vit"
+},
+"1120": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "vit"
+},
+"1121": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "vit"
+},
+"1122": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "vit"
+},
+"1123": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "vit"
+},
+"1124": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "str"
+},
+"1125": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "str"
+},
+"1126": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "str"
+},
+"1127": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "str"
+},
+"1128": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "str"
+},
+"1129": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "agi"
+},
+"1130": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "agi"
+},
+"1131": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "agi"
+},
+"1132": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "agi"
+},
+"1133": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "agi"
+},
+"1134": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "eng"
+},
+"1135": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "eng"
+},
+"1136": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "eng"
+},
+"1137": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "eng"
+},
+"1138": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "eng"
+},
+"1139": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "vit"
+},
+"1140": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "vit"
+},
+"1141": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "vit"
+},
+"1142": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "vit"
+},
+"1143": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "vit"
+},
+"1144": {
+"kind": "enhance_damage_addon",
+"gen": "copy"
+},
+"1145": {
+"kind": "EPSA_EQ_addon",
+"gen": "copy",
+"prop": "defense"
+},
+"1146": {
+"kind": "enhance_damage_addon",
+"gen": "copy"
+},
+"1147": {
+"kind": "EPSA_EQ_addon",
+"gen": "copy",
+"prop": "defense"
+},
+"1148": {
+"kind": "enhance_damage_addon",
+"gen": "copy"
+},
+"1149": {
+"kind": "EPSA_EQ_addon",
+"gen": "copy",
+"prop": "defense"
+},
+"1150": {
+"kind": "enhance_damage_addon",
+"gen": "copy"
+},
+"1151": {
+"kind": "EPSA_EQ_addon",
+"gen": "copy",
+"prop": "defense"
+},
+"1152": {
+"kind": "enhance_damage_addon",
+"gen": "copy"
+},
+"1153": {
+"kind": "EPSA_EQ_addon",
+"gen": "copy",
+"prop": "defense"
+},
+"1154": {
+"kind": "enhance_magic_damage_addon",
+"gen": "copy"
+},
+"1155": {
+"kind": "enhance_all_resistance_addon",
+"gen": "copy"
+},
+"1156": {
+"kind": "enhance_magic_damage_addon",
+"gen": "copy"
+},
+"1157": {
+"kind": "enhance_all_resistance_addon",
+"gen": "copy"
+},
+"1158": {
+"kind": "enhance_magic_damage_addon",
+"gen": "copy"
+},
+"1159": {
+"kind": "enhance_all_resistance_addon",
+"gen": "copy"
+},
+"1160": {
+"kind": "enhance_magic_damage_addon",
+"gen": "copy"
+},
+"1161": {
+"kind": "enhance_all_resistance_addon",
+"gen": "copy"
+},
+"1162": {
+"kind": "enhance_magic_damage_addon",
+"gen": "copy"
+},
+"1163": {
+"kind": "enhance_all_resistance_addon",
+"gen": "copy"
+},
+"1164": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "attack"
+},
+"1165": {
+"kind": "EPSA_EQ_addon",
+"gen": "copy",
+"prop": "armor"
+},
+"1166": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "attack"
+},
+"1167": {
+"kind": "EPSA_EQ_addon",
+"gen": "copy",
+"prop": "armor"
+},
+"1168": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "attack"
+},
+"1169": {
+"kind": "EPSA_EQ_addon",
+"gen": "copy",
+"prop": "armor"
+},
+"1170": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "attack"
+},
+"1171": {
+"kind": "EPSA_EQ_addon",
+"gen": "copy",
+"prop": "armor"
+},
+"1172": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "attack"
+},
+"1173": {
+"kind": "EPSA_EQ_addon",
+"gen": "copy",
+"prop": "armor"
+},
+"1174": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1175": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1176": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1177": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1178": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1179": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "max_mp"
+},
+"1180": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "max_mp"
+},
+"1181": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "max_mp"
+},
+"1182": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "max_mp"
+},
+"1183": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "max_mp"
+},
+"1184": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage0"
+},
+"1185": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance0"
+},
+"1186": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage0"
+},
+"1187": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance0"
+},
+"1188": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage0"
+},
+"1189": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance0"
+},
+"1190": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage0"
+},
+"1191": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance0"
+},
+"1192": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage0"
+},
+"1193": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance0"
+},
+"1194": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage1"
+},
+"1195": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance1"
+},
+"1196": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage1"
+},
+"1197": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance1"
+},
+"1198": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage1"
+},
+"1199": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance1"
+},
+"1200": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage1"
+},
+"1201": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance1"
+},
+"1202": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage1"
+},
+"1203": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance1"
+},
+"1204": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage2"
+},
+"1205": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance2"
+},
+"1206": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage2"
+},
+"1207": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance2"
+},
+"1208": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage2"
+},
+"1209": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance2"
+},
+"1210": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage2"
+},
+"1211": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance2"
+},
+"1212": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage2"
+},
+"1213": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance2"
+},
+"1214": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage3"
+},
+"1215": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance3"
+},
+"1216": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage3"
+},
+"1217": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance3"
+},
+"1218": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage3"
+},
+"1219": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance3"
+},
+"1220": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage3"
+},
+"1221": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance3"
+},
+"1222": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage3"
+},
+"1223": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance3"
+},
+"1224": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage4"
+},
+"1225": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance4"
+},
+"1226": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage4"
+},
+"1227": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance4"
+},
+"1228": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage4"
+},
+"1229": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance4"
+},
+"1230": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage4"
+},
+"1231": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance4"
+},
+"1232": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "addon_damage4"
+},
+"1233": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "resistance4"
+},
+"1234": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_mp"
+},
+"1235": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_mp"
+},
+"1236": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_mp"
+},
+"1237": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_mp"
+},
+"1238": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_mp"
+},
+"1239": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_hp"
+},
+"1240": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_hp"
+},
+"1241": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_hp"
+},
+"1242": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_hp"
+},
+"1243": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_hp"
+},
+"1244": {
+"kind": "EPSA_EQ_addon",
+"gen": "normal",
+"prop": "defense"
+},
+"1245": {
+"kind": "EPSA_EQ_addon",
+"gen": "normal",
+"prop": "defense"
+},
+"1246": {
+"kind": "EPSA_EQ_addon",
+"gen": "normal",
+"prop": "defense"
+},
+"1247": {
+"kind": "EPSA_EQ_addon",
+"gen": "normal",
+"prop": "defense"
+},
+"1248": {
+"kind": "EPSA_EQ_addon",
+"gen": "normal",
+"prop": "defense"
+},
+"1249": {
+"kind": "EPSA_EQ_addon",
+"gen": "normal",
+"prop": "defense"
+},
+"1250": {
+"kind": "EPSA_EQ_addon",
+"gen": "normal",
+"prop": "defense"
+},
+"1251": {
+"kind": "EPSA_EQ_addon",
+"gen": "normal",
+"prop": "defense"
+},
+"1252": {
+"kind": "EPSA_EQ_addon",
+"gen": "normal",
+"prop": "defense"
+},
+"1253": {
+"kind": "EPSA_EQ_addon",
+"gen": "normal",
+"prop": "defense"
+},
+"1254": {
+"kind": "EPSA_EQ_addon",
+"gen": "normal",
+"prop": "defense"
+},
+"1255": {
+"kind": "EPSA_EQ_addon",
+"gen": "normal",
+"prop": "defense"
+},
+"1256": {
+"kind": "EPSA_EQ_addon",
+"gen": "normal",
+"prop": "defense"
+},
+"1257": {
+"kind": "EPSA_EQ_addon",
+"gen": "normal",
+"prop": "defense"
+},
+"1258": {
+"kind": "EPSA_EQ_addon",
+"gen": "normal",
+"prop": "armor"
+},
+"1259": {
+"kind": "EPSA_EQ_addon",
+"gen": "normal",
+"prop": "armor"
+},
+"1260": {
+"kind": "EPSA_EQ_addon",
+"gen": "normal",
+"prop": "armor"
+},
+"1261": {
+"kind": "EPSA_EQ_addon",
+"gen": "normal",
+"prop": "armor"
+},
+"1262": {
+"kind": "EPSA_EQ_addon",
+"gen": "normal",
+"prop": "armor"
+},
+"1263": {
+"kind": "EPSA_EQ_addon",
+"gen": "normal",
+"prop": "armor"
+},
+"1264": {
+"kind": "EPSA_EQ_addon",
+"gen": "normal",
+"prop": "armor"
+},
+"1265": {
+"kind": "EPSA_EQ_addon",
+"gen": "normal",
+"prop": "armor"
+},
+"1266": {
+"kind": "EPSA_EQ_addon",
+"gen": "normal",
+"prop": "armor"
+},
+"1267": {
+"kind": "EPSA_EQ_addon",
+"gen": "normal",
+"prop": "armor"
+},
+"1268": {
+"kind": "EPSA_EQ_addon",
+"gen": "normal",
+"prop": "armor"
+},
+"1269": {
+"kind": "EPSA_EQ_addon",
+"gen": "normal",
+"prop": "armor"
+},
+"1270": {
+"kind": "EPSA_EQ_addon",
+"gen": "normal",
+"prop": "armor"
+},
+"1271": {
+"kind": "EPSA_EQ_addon",
+"gen": "normal",
+"prop": "armor"
+},
+"1272": {
+"kind": "EPSA_addon",
+"gen": "pct",
+"prop": "pct_damage_reduce"
+},
+"1273": {
+"kind": "EPSA_addon",
+"gen": "pct",
+"prop": "pct_damage_reduce"
+},
+"1274": {
+"kind": "EPSA_addon",
+"gen": "pct",
+"prop": "pct_damage_reduce"
+},
+"1275": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"1276": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"1277": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"1278": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"1279": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"1280": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"1281": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"1282": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"1283": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"1284": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"1285": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"1286": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"1287": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"1288": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"1289": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"1290": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"1291": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"1292": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"1293": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"1294": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"1295": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"1296": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"1297": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"1298": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"1299": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"1300": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"1301": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"1302": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"1303": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"1304": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"1305": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"1306": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"1307": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"1308": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"1309": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"1310": {
+"kind": "item_skill_addon",
+"gen": "copy"
+},
+"1311": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "attack"
+},
+"1312": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "attack"
+},
+"1313": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "attack"
+},
+"1314": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "attack"
+},
+"1315": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "attack"
+},
+"1316": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "attack"
+},
+"1317": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "attack"
+},
+"1318": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "attack"
+},
+"1319": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "attack"
+},
+"1320": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "attack"
+},
+"1321": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "attack"
+},
+"1322": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "attack"
+},
+"1323": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "attack"
+},
+"1324": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "attack"
+},
+"1325": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_mp"
+},
+"1326": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_mp"
+},
+"1327": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_mp"
+},
+"1328": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_mp"
+},
+"1329": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_mp"
+},
+"1330": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_mp"
+},
+"1331": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_mp"
+},
+"1332": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_mp"
+},
+"1333": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_mp"
+},
+"1334": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_mp"
+},
+"1335": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_hp"
+},
+"1336": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_hp"
+},
+"1337": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_hp"
+},
+"1338": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_hp"
+},
+"1339": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_hp"
+},
+"1340": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_hp"
+},
+"1341": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_hp"
+},
+"1342": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_hp"
+},
+"1343": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_hp"
+},
+"1344": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_hp"
+},
+"1345": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"hp_enhance"
+]
+},
+"1346": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"hp_enhance"
+]
+},
+"1347": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"hp_enhance"
+]
+},
+"1348": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"hp_enhance"
+]
+},
+"1349": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"hp_enhance"
+]
+},
+"1350": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"mp_enhance"
+]
+},
+"1351": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"mp_enhance"
+]
+},
+"1352": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"mp_enhance"
+]
+},
+"1353": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"mp_enhance"
+]
+},
+"1354": {
+"kind": "IA_EA_ESS",
+"gen": "normal",
+"ess": [
+"armor",
+"mp_enhance"
+]
+},
+"1355": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_mp"
+},
+"1356": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_mp"
+},
+"1357": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_mp"
+},
+"1358": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_mp"
+},
+"1359": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_mp"
+},
+"1360": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_mp"
+},
+"1361": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_mp"
+},
+"1362": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_mp"
+},
+"1363": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_mp"
+},
+"1364": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_mp"
+},
+"1365": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_mp"
+},
+"1366": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_mp"
+},
+"1367": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_mp"
+},
+"1368": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_mp"
+},
+"1369": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_mp"
+},
+"1370": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_hp"
+},
+"1371": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_hp"
+},
+"1372": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_hp"
+},
+"1373": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_hp"
+},
+"1374": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_hp"
+},
+"1375": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_hp"
+},
+"1376": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_hp"
+},
+"1377": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_hp"
+},
+"1378": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_hp"
+},
+"1379": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_hp"
+},
+"1380": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_hp"
+},
+"1381": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_hp"
+},
+"1382": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_hp"
+},
+"1383": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_hp"
+},
+"1384": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_hp"
+},
+"1385": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "attack"
+},
+"1386": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "attack"
+},
+"1387": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "attack"
+},
+"1388": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "attack"
+},
+"1389": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "attack"
+},
+"1390": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "attack"
+},
+"1391": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "attack"
+},
+"1392": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "attack"
+},
+"1393": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "attack"
+},
+"1395": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "attack"
+},
+"1396": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "attack"
+},
+"1397": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "attack"
+},
+"1398": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "attack"
+},
+"1399": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "attack"
+},
+"1401": {
+"kind": "enhance_weapon_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_both"
+]
+},
+"1402": {
+"kind": "enhance_weapon_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_both"
+]
+},
+"1403": {
+"kind": "enhance_weapon_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_both"
+]
+},
+"1404": {
+"kind": "enhance_weapon_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_both"
+]
+},
+"1405": {
+"kind": "enhance_weapon_damage_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"damage_both"
+]
+},
+"1406": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "attack"
+},
+"1407": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "attack"
+},
+"1408": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "attack"
+},
+"1409": {
+"kind": "EPSA_EQ_addon",
+"gen": "normal",
+"prop": "armor"
+},
+"1410": {
+"kind": "EPSA_EQ_addon",
+"gen": "normal",
+"prop": "armor"
+},
+"1411": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_hp"
+},
+"1412": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_hp"
+},
+"1413": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_hp"
+},
+"1414": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_hp"
+},
+"1415": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_hp"
+},
+"1416": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "max_hp"
+},
+"1417": {
+"kind": "reduce_cast_time_addon",
+"gen": "pct"
+},
+"1418": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "agi"
+},
+"1419": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "eng"
+},
+"1420": {
+"kind": "EPSA_EQ_addon",
+"gen": "normal",
+"prop": "defense"
+},
+"1421": {
+"kind": "EPSA_addon",
+"gen": "pct",
+"prop": "pct_crit"
+},
+"1422": {
+"kind": "enhance_weapon_attack_range",
+"gen": "copy",
+"ess": [
+"weapon",
+"range_add"
+]
+},
+"1423": {
+"kind": "enhance_weapon_magic_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"magic_both"
+]
+},
+"1424": {
+"kind": "enhance_weapon_magic_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"magic_both"
+]
+},
+"1425": {
+"kind": "enhance_weapon_magic_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"magic_both"
+]
+},
+"1426": {
+"kind": "enhance_weapon_magic_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"magic_both"
+]
+},
+"1427": {
+"kind": "enhance_weapon_magic_addon",
+"gen": "normal",
+"ess": [
+"weapon",
+"magic_both"
+]
+},
+"1428": {
+"kind": "reduce_cast_time_addon",
+"gen": "pct"
+},
+"1429": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "str"
+},
+"1430": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "str"
+},
+"1431": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "str"
+},
+"1432": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "str"
+},
+"1433": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "str"
+},
+"1434": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "agi"
+},
+"1435": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "agi"
+},
+"1436": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "agi"
+},
+"1437": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "agi"
+},
+"1438": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "agi"
+},
+"1439": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "eng"
+},
+"1440": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "eng"
+},
+"1441": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "eng"
+},
+"1442": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "eng"
+},
+"1443": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "eng"
+},
+"1444": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "vit"
+},
+"1445": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "vit"
+},
+"1446": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "vit"
+},
+"1447": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "vit"
+},
+"1448": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "vit"
+},
+"1449": {
+"kind": "reduce_cast_time_addon",
+"gen": "pct"
+},
+"1450": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "str"
+},
+"1451": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "str"
+},
+"1452": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "str"
+},
+"1453": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "str"
+},
+"1454": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "str"
+},
+"1455": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "agi"
+},
+"1456": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "agi"
+},
+"1457": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "agi"
+},
+"1458": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "agi"
+},
+"1459": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "agi"
+},
+"1460": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "eng"
+},
+"1461": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "eng"
+},
+"1462": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "eng"
+},
+"1463": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "eng"
+},
+"1464": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "eng"
+},
+"1465": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "vit"
+},
+"1466": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "vit"
+},
+"1467": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "vit"
+},
+"1468": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "vit"
+},
+"1469": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "vit"
+},
+"1470": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "str"
+},
+"1471": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "str"
+},
+"1472": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "str"
+},
+"1473": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "str"
+},
+"1474": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "str"
+},
+"1475": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "agi"
+},
+"1476": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "agi"
+},
+"1477": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "agi"
+},
+"1478": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "agi"
+},
+"1479": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "agi"
+},
+"1480": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "eng"
+},
+"1481": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "eng"
+},
+"1482": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "eng"
+},
+"1483": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "eng"
+},
+"1484": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "eng"
+},
+"1485": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "vit"
+},
+"1486": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "vit"
+},
+"1487": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "vit"
+},
+"1488": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "vit"
+},
+"1489": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "vit"
+},
+"1490": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "str"
+},
+"1491": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "vit"
+},
+"1492": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "str"
+},
+"1493": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "vit"
+},
+"1494": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "agi"
+},
+"1495": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "eng"
+},
+"1496": {
+"kind": "refine_addon_template2",
+"gen": "copy"
+},
+"1497": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1498": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1499": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1500": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1501": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1502": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1503": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "defense"
+},
+"1504": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1505": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "armor"
+},
+"1510": {
+"kind": "EPSA_addon",
+"gen": "pct",
+"prop": "pct_crit"
+},
+"1511": {
+"kind": "reduce_cast_time_addon",
+"gen": "pct"
+},
+"1512": {
+"kind": "EPSA_addon",
+"gen": "pct",
+"prop": "pct_attack"
+},
+"1513": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "str"
+},
+"1514": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "agi"
+},
+"1515": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "vit"
+},
+"1516": {
+"kind": "EPSA_addon",
+"gen": "normal",
+"prop": "eng"
+},
+"1517": {
+"kind": "EPSA_addon",
+"gen": "pct",
+"prop": "pct_crit"
+},
+"1518": {
+"kind": "reduce_cast_time_addon",
+"gen": "pct"
+},
+"1519": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+0
+]
+},
+"1520": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+0
+]
+},
+"1521": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+0
+]
+},
+"1523": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+0
+]
+},
+"1524": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+0
+]
+},
+"1525": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+0
+]
+},
+"1526": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+0
+]
+},
+"1527": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+0
+]
+},
+"1528": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+0
+]
+},
+"1529": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+0
+]
+},
+"1530": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+0
+]
+},
+"1531": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+0
+]
+},
+"1532": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+0
+]
+},
+"1533": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+0
+]
+},
+"1534": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+0
+]
+},
+"1535": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+0
+]
+},
+"1536": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+0
+]
+},
+"1537": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+0
+]
+},
+"1538": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+0
+]
+},
+"1539": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+0
+]
+},
+"1540": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+0
+]
+},
+"1541": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+0
+]
+},
+"1542": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+0
+]
+},
+"1544": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+0
+]
+},
+"1545": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+0
+]
+},
+"1546": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+1
+]
+},
+"1547": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+0
+]
+},
+"1549": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+1
+]
+},
+"1550": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+1
+]
+},
+"1551": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+0
+]
+},
+"1552": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+1
+]
+},
+"1553": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+1
+]
+},
+"1554": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+0
+]
+},
+"1555": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+1
+]
+},
+"1556": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+1
+]
+},
+"1557": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+0
+]
+},
+"1558": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+1
+]
+},
+"1559": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+1
+]
+},
+"1560": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+0
+]
+},
+"1561": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+1
+]
+},
+"1562": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+1
+]
+},
+"1563": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+0
+]
+},
+"1564": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+1
+]
+},
+"1565": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+0
+]
+},
+"1566": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+1
+]
+},
+"1567": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+1
+]
+},
+"1568": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+1
+]
+},
+"1569": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+1
+]
+},
+"1570": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+2
+]
+},
+"1571": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+1
+]
+},
+"1572": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+2
+]
+},
+"1573": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+2
+]
+},
+"1574": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+1
+]
+},
+"1575": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+2
+]
+},
+"1576": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+1
+]
+},
+"1577": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+2
+]
+},
+"1578": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+2
+]
+},
+"1579": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+1
+]
+},
+"1580": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+2
+]
+},
+"1581": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+2
+]
+},
+"1582": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+1
+]
+},
+"1583": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+2
+]
+},
+"1584": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+1
+]
+},
+"1585": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+2
+]
+},
+"1586": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+2
+]
+},
+"1587": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+2
+]
+},
+"1588": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+1
+]
+},
+"1589": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+2
+]
+},
+"1590": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+1
+]
+},
+"1591": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+2
+]
+},
+"1592": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+2
+]
+},
+"1593": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+1
+]
+},
+"1594": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+3
+]
+},
+"1595": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+1
+]
+},
+"1596": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+3
+]
+},
+"1597": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+3
+]
+},
+"1598": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+1
+]
+},
+"1599": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+3
+]
+},
+"1600": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+1
+]
+},
+"1601": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+3
+]
+},
+"1602": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+3
+]
+},
+"1603": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+1
+]
+},
+"1604": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+3
+]
+},
+"1605": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+1
+]
+},
+"1606": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+3
+]
+},
+"1607": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+3
+]
+},
+"1608": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+1
+]
+},
+"1609": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+3
+]
+},
+"1610": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+1
+]
+},
+"1611": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+1
+]
+},
+"1612": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+3
+]
+},
+"1613": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+3
+]
+},
+"1614": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+3
+]
+},
+"1616": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+2
+]
+},
+"1617": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+3
+]
+},
+"1618": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+3
+]
+},
+"1619": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+2
+]
+},
+"1620": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+4
+]
+},
+"1621": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+2
+]
+},
+"1622": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+4
+]
+},
+"1623": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+2
+]
+},
+"1624": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+4
+]
+},
+"1625": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+4
+]
+},
+"1626": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+2
+]
+},
+"1627": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+4
+]
+},
+"1628": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+2
+]
+},
+"1629": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+4
+]
+},
+"1630": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+2
+]
+},
+"1631": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+4
+]
+},
+"1632": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+4
+]
+},
+"1633": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+2
+]
+},
+"1634": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+2
+]
+},
+"1635": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+2
+]
+},
+"1636": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+2
+]
+},
+"1637": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+2
+]
+},
+"1638": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+4
+]
+},
+"1639": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+2
+]
+},
+"1640": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+4
+]
+},
+"1641": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+2
+]
+},
+"1642": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+4
+]
+},
+"1643": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+4
+]
+},
+"1644": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+2
+]
+},
+"1645": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+4
+]
+},
+"1646": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+2
+]
+},
+"1647": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+4
+]
+},
+"1648": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+2
+]
+},
+"1649": {
+"kind": "item_armor_enhance_resistance",
+"gen": "normal",
+"ess": [
+"armor",
+"resistance",
+4
+]
+},
+"1650": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+2
+]
+},
+"1651": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+3
+]
+},
+"1652": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+3
+]
+},
+"1653": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+3
+]
+},
+"1654": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+3
+]
+},
+"1655": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+3
+]
+},
+"1656": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+3
+]
+},
+"1657": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+3
+]
+},
+"1658": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+3
+]
+},
+"1659": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+3
+]
+},
+"1660": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+3
+]
+},
+"1661": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+3
+]
+},
+"1662": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+3
+]
+},
+"1663": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+3
+]
+},
+"1664": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+3
+]
+},
+"1665": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+3
+]
+},
+"1666": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+3
+]
+},
+"1667": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+3
+]
+},
+"1668": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+3
+]
+},
+"1669": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+4
+]
+},
+"1670": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+4
+]
+},
+"1671": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+4
+]
+},
+"1672": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+4
+]
+},
+"1673": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+4
+]
+},
+"1674": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+4
+]
+},
+"1675": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+4
+]
+},
+"1676": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+4
+]
+},
+"1677": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+4
+]
+},
+"1678": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+4
+]
+},
+"1679": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+4
+]
+},
+"1680": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+4
+]
+},
+"1681": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+4
+]
+},
+"1682": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+4
+]
+},
+"1683": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+4
+]
+},
+"1684": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+4
+]
+},
+"1685": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+4
+]
+},
+"1686": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+4
+]
+},
+"1687": {
+"kind": "item_decoration_enchance_resistance",
+"gen": "normal",
+"ess": [
+"decoration",
+"resistance",
+0
+]
+},
+"1688": {
+"kind": "EPSA_addon",
+"gen": "pct",
+"prop": "pct_max_hp"
+},
+"1689": {
+"kind": "EPSA_addon",
+"gen": "pct",
+"prop": "pct_max_mp"
+},
+"1690": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "hp_gen"
+},
+"1691": {
+"kind": "EPSA_addon",
+"gen": "copy",
+"prop": "mp_gen"
+},
+"1692": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1693": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1694": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1695": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1696": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1697": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1698": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1699": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1700": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1701": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1702": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1703": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1704": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1705": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1706": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1707": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1708": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1709": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1710": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1711": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1712": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1713": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1714": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1715": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1716": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1717": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1718": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1719": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1720": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1721": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1722": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1723": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1724": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1725": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1726": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1727": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1728": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1729": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1730": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1731": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1732": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1733": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1734": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1735": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1736": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1737": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1738": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1739": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1740": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1741": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1742": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1743": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1744": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1745": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1746": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1747": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1748": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1749": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1750": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1751": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1752": {
+"kind": "refine_addon_template2",
+"gen": "copy"
+},
+"1753": {
+"kind": "refine_addon_template2",
+"gen": "copy"
+},
+"1754": {
+"kind": "refine_addon_template2",
+"gen": "copy"
+},
+"1755": {
+"kind": "refine_addon_template2",
+"gen": "copy"
+},
+"1756": {
+"kind": "refine_addon_template2",
+"gen": "copy"
+},
+"1757": {
+"kind": "refine_addon_template2",
+"gen": "copy"
+},
+"1758": {
+"kind": "refine_addon_template2",
+"gen": "copy"
+},
+"1759": {
+"kind": "refine_addon_template2",
+"gen": "copy"
+},
+"1760": {
+"kind": "refine_addon_template2",
+"gen": "copy"
+},
+"1761": {
+"kind": "refine_addon_template2",
+"gen": "copy"
+},
+"1762": {
+"kind": "refine_addon_template2",
+"gen": "copy"
+},
+"1763": {
+"kind": "refine_addon_template2",
+"gen": "copy"
+},
+"1764": {
+"kind": "refine_addon_template2",
+"gen": "copy"
+},
+"1765": {
+"kind": "refine_addon_template2",
+"gen": "copy"
+},
+"1766": {
+"kind": "refine_addon_template2",
+"gen": "copy"
+},
+"1767": {
+"kind": "refine_addon_template2",
+"gen": "copy"
+},
+"1768": {
+"kind": "refine_addon_template2",
+"gen": "copy"
+},
+"1769": {
+"kind": "refine_addon_template2",
+"gen": "copy"
+},
+"1770": {
+"kind": "refine_addon_template2",
+"gen": "copy"
+},
+"1771": {
+"kind": "refine_addon_template2",
+"gen": "copy"
+},
+"1772": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1773": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1774": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1775": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1776": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1777": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1778": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1779": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1780": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1781": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1782": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1783": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1784": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1785": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1786": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1787": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1788": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1789": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1790": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1791": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1792": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1793": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1794": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1795": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1796": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1797": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1798": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1799": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1800": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1801": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1802": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1803": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1804": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1805": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1806": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1807": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1808": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1809": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1810": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1811": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1812": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1813": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1814": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1815": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1816": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1817": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1818": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1819": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1820": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1821": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1822": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1823": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1824": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1825": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1826": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1827": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1828": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1829": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1830": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "max_hp"
+},
+"1832": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "defense"
+},
+"1833": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "defense"
+},
+"1834": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "defense"
+},
+"1835": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "defense"
+},
+"1836": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "defense"
+},
+"1837": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "defense"
+},
+"1838": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "defense"
+},
+"1839": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "defense"
+},
+"1840": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "defense"
+},
+"1841": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "defense"
+},
+"1842": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "defense"
+},
+"1843": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "defense"
+},
+"1844": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "defense"
+},
+"1845": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "defense"
+},
+"1846": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "defense"
+},
+"1847": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "defense"
+},
+"1848": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "defense"
+},
+"1849": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "defense"
+},
+"1850": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "defense"
+},
+"1851": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "defense"
+},
+"1852": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1853": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1854": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1855": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1856": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1857": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1858": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1859": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1860": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1861": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1862": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1863": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1864": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1865": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1866": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1867": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1868": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1869": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1870": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1871": {
+"kind": "refine_addon_template",
+"gen": "copy"
+},
+"1872": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "armor"
+},
+"1873": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "armor"
+},
+"1874": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "armor"
+},
+"1875": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "armor"
+},
+"1876": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "armor"
+},
+"1877": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "armor"
+},
+"1878": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "armor"
+},
+"1879": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "armor"
+},
+"1880": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "armor"
+},
+"1881": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "armor"
+},
+"1882": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "armor"
+},
+"1883": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "armor"
+},
+"1884": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "armor"
+},
+"1885": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "armor"
+},
+"1886": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "armor"
+},
+"1887": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "armor"
+},
+"1888": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "armor"
+},
+"1889": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "armor"
+},
+"1890": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "armor"
+},
+"1891": {
+"kind": "refine_addon_template",
+"gen": "copy",
+"prop": "armor"
+},
+"1895": {
+"kind": "set_equip_addon",
+"gen": "normal",
+"prop": "str"
+},
+"1896": {
+"kind": "set_equip_addon",
+"gen": "pct",
+"prop": "pct_damage_reduce"
+},
+"1897": {
+"kind": "set_equip_addon",
+"gen": "normal",
+"prop": "agi"
+},
+"1898": {
+"kind": "set_equip_addon",
+"gen": "pct",
+"prop": "pct_damage_reduce"
+},
+"1899": {
+"kind": "set_equip_addon",
+"gen": "normal",
+"prop": "eng"
+},
+"1900": {
+"kind": "set_equip_addon",
+"gen": "pct",
+"prop": "pct_damage_reduce"
+},
+"1901": {
+"kind": "set_equip_addon",
+"gen": "copy"
+},
+"1902": {
+"kind": "set_equip_addon",
+"gen": "normal",
+"prop": "vit"
+},
+"1903": {
+"kind": "set_equip_addon",
+"gen": "pct",
+"prop": "pct_crit"
+},
+"1904": {
+"kind": "set_equip_addon",
+"gen": "copy"
+},
+"1905": {
+"kind": "set_equip_addon",
+"gen": "normal",
+"prop": "vit"
+},
+"1906": {
+"kind": "set_equip_addon",
+"gen": "pct",
+"prop": "pct_crit"
+},
+"1907": {
+"kind": "set_equip_addon",
+"gen": "copy"
+},
+"1908": {
+"kind": "set_equip_addon",
+"gen": "normal",
+"prop": "vit"
+},
+"1909": {
+"kind": "set_equip_addon",
+"gen": "pct",
+"prop": "pct_crit"
+}
+}
+}
