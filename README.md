@@ -1,245 +1,248 @@
-# Perfect World (完美世界) 0.7.2 BETA — estudo de um servidor local
+# Perfect World (完美世界) 0.7.2 BETA — a local server study
 
-> **Aviso.** Este repositório é um **estudo** de engenharia reversa, sem fins lucrativos, sobre uma versão
-> **antiga** do jogo: o beta público chinês de 2005 (cliente 0.7.2, build 1137). Não é afiliado, autorizado
-> nem endossado pelos donos do jogo e não há nenhuma intenção comercial.
+> **Notice.** This repository is a non-commercial reverse-engineering **study** of an **old** version of the
+> game: the 2005 Chinese public beta (client 0.7.2, build 1137). It is not affiliated with, authorized or
+> endorsed by the owners of the game, and there is no commercial intent of any kind.
 >
-> *Perfect World* (完美世界) foi desenvolvido e publicado pela **Beijing Perfect World**
-> (北京完美时空网络技术有限公司, hoje Perfect World Co., Ltd.), com o beta público lançado em novembro de 2005.
-> Todos os direitos sobre o jogo, os nomes, as imagens, os modelos, os textos e os arquivos do cliente e do
-> servidor pertencem a eles. **Nenhum arquivo do jogo está neste repositório**: aqui estão apenas o código do
-> servidor escrito para o estudo, ferramentas, tabelas de dados derivadas e documentação.
+> *Perfect World* (完美世界) was developed and published by **Beijing Perfect World**
+> (北京完美时空网络技术有限公司, now Perfect World Co., Ltd.); its public beta was launched in November 2005.
+> All rights to the game, its names, images, models, texts and client and server files belong to them.
+> **No game files are included in this repository**: it only contains the server code written for this study,
+> tools, derived data tables and documentation.
 >
-> **Sobre a versão 1.2.6.** O cliente 0.7.2 não traz a parte do servidor (regras, posições, missões...). Tudo o
-> que faltava foi **aproximado** usando como referência um cliente e um servidor da versão 1.2.6 (estrutura dos
-> dados, fórmulas e valores ausentes). Arquivos, modelos e animações continuam sendo os da 0.7.2; os trechos de
-> código que vieram do 1.2.6 trazem a marca `[1.2.6: função]`. Detalhes em
-> [Regras de jogo derivadas do 1.2.6](#regras-de-jogo-derivadas-do-126).
+> **About version 1.2.6.** The 0.7.2 client does not contain the server side of the game (rules, positions,
+> quests...). Everything that was missing was **approximated** using a 1.2.6 client and server as a reference
+> (data layouts, formulas and missing values). Files, models and animations are still the 0.7.2 ones; code that
+> came from 1.2.6 is tagged `[1.2.6: function]`. Details in
+> [Game rules derived from 1.2.6](#game-rules-derived-from-126).
 
-## Requisitos
+## Requirements
 
-- **Windows** (o cliente de 2005 é um executável Windows de 32 bits; testado no Windows 11).
-- **Python 3.10 ou mais novo** no PATH (`py` ou `python`). O servidor usa só a biblioteca padrão:
-  nada para instalar com `pip`.
-- **O cliente do beta público 0.7.2 build 1137** (`完美世界公测客户端`, três CDs `PW_DISK1..3`). Ele não é
-  distribuído aqui: use a sua própria cópia. O executável testado tem SHA-256
+- **Windows** (the 2005 client is a 32-bit Windows executable; tested on Windows 11).
+- **Python 3.10 or newer** on the PATH (`py` or `python`). The server only uses the standard library:
+  nothing to install with `pip`.
+- **The 0.7.2 build 1137 public beta client** (`完美世界公测客户端`, three CDs `PW_DISK1..3`). It is not
+  distributed here: use your own copy. The tested executable has SHA-256
   `62fffe93b85c5312c15cd43c483b44e5b6b9bb9a2c6a38744f97f1f21cda4379`.
 
-## Como rodar
+## How to run
 
-1. Clone o repositório:
+1. Clone the repository:
    ```
    git clone https://github.com/Guilherme-Luis/Perfect-World-0.7.2-BETA.git
    ```
-2. Instale o cliente dentro dele, na pasta **`pw-2005`**: rode `PW_DISK1\install.exe` e escolha como destino
-   `<pasta do repositório>\pw-2005` (o executável fica em `pw-2005\element\elementclient.exe`).
-3. Dê dois cliques em **`IniciarJogo.bat`**. Na primeira vez ele prepara o cliente
-   (`tools/setup_client.py`, veja [Alterações feitas no cliente](#alterações-feitas-no-cliente)); depois abre o
-   servidor numa janela própria e o jogo.
-4. No aviso do beta clique em **确定** (OK). Na primeira vez, escolha **Servidor Local** e clique em **选择**.
-5. Digite qualquer usuário e senha e clique em **进入游戏**: a conta é criada na hora (o servidor aceita
-   qualquer senha). Crie um personagem em **创建角色**, digite o nome, **确定** e depois **进入游戏**.
+2. Install the client inside it, in the **`pw-2005`** folder: run `PW_DISK1\install.exe` and choose
+   `<repository folder>\pw-2005` as the destination (the executable ends up in `pw-2005\element\elementclient.exe`).
+3. Double-click **`IniciarJogo.bat`** ("start game"). On the first run it prepares the client
+   (`tools/setup_client.py`, see [Changes made to the client](#changes-made-to-the-client)); then it opens the
+   server in its own window and starts the game.
+4. On the beta notice click **确定** (OK). The first time, choose **Servidor Local** and click **选择** (select).
+5. Type any user name and password and click **进入游戏** (enter game): the account is created on the spot (the
+   server accepts any password). Create a character with **创建角色**, type a name, **确定**, then **进入游戏**.
 
-Para subir só o servidor, use `IniciarServidor.bat` (com `-v` registra cada pacote). Contas, personagens,
-posição e configuração da interface ficam em `server/data/pw.db` (SQLite, criado na primeira execução).
+To start only the server, use `IniciarServidor.bat` (with `-v` it logs every packet). Accounts, characters,
+positions and interface settings are stored in `server/data/pw.db` (SQLite, created on the first run).
 
-O personagem nasce no ponto de nascimento da raça, lido da tabela de classes (`clsconfig`) do banco do
-servidor 1.2.6: humanos perto de 剑仙城 (鹏程客栈), bárbaros no 北关营地 (应龙谷) e alados em 落缨村 (羽嘉森林);
-as alturas batem exatamente com o terreno da 0.7.2.
+New characters start at their race's birth point, read from the class table (`clsconfig`) of the 1.2.6 server
+database: humans near 剑仙城 (鹏程客栈), untamed at 北关营地 (应龙谷) and winged elves at 落缨村 (羽嘉森林);
+the heights match the 0.7.2 terrain exactly.
 
-## O que funciona
+## What works
 
-| Parte | Situação |
+| Feature | Status |
 |---|---|
-| Lista de servidores, login e criptografia | ok |
-| Listar, criar, apagar e selecionar personagem | ok |
-| Entrar no mundo, HUD (HP/MP/nível/atributos) e minimapa | ok |
-| Andar, com a posição salva ao sair | ok |
-| Chat público e configuração da interface e da ajuda | ok |
-| NPCs e monstros nas posições originais (1.479 NPCs, 25.995 monstros) | ok |
-| Conversar com NPC (abre a janela de diálogo) | ok |
-| Combate corpo a corpo (com animação do golpe), IA (passear, perseguir, atacar), monstros agressivos, EXP, nível, renascimento dos monstros | ok |
-| IA dos monstros com as regras do servidor 1.2.6: visão (`sight_range`), esquecer o alvo após `aggro_time` sem apanhar, desistir além de `aggro_range`, voltar para casa a 100 m, pedir ajuda à própria facção — valores da 0.7.2 | ok |
-| Morte do jogador e ressurreição ("回到附近城市" leva à cidade/vila mais próxima; pergaminho revive no local) | ok |
-| Água: câmera mergulha, barra de fôlego, afogamento (áreas de água importadas do `watermap` do 1.2.6 → `server/data/water.json`) | ok |
-| Teletransporte pelo NPC | servidor pronto (serviço 5); a tela de destinos do cliente ainda não lista as cidades — use `!ir` |
-| Inventário salvo no banco, drops de itens e dinheiro dos monstros (tabelas reais de drop); o butim cai no chão perto do corpo, reservado 30 s a quem matou (regra do 1.2.6) | ok |
-| Usar poções (cura instantânea/gradual), 回城香 (volta à cidade), pergaminho de ressurreição | ok |
-| Comprar/vender em NPCs (preços reais do `elements.data`) | implementado, falta testar no jogo |
-| Armazém (banqueiro → 普通存储服务, ou `!armazem`): guardar/retirar itens, dinheiro, salvo no banco | ok |
-| Correio (banqueiro → 邮件服务): abre a caixa de entrada (vazia); escrever/ler cartas ainda não | parcial |
-| Serviço de NPC ainda não implementado (leilão, fabricação...) | o servidor avisa no chat e reabre a janela do NPC; feche-a para liberar o personagem |
-| Aprender habilidades no mestre da classe (custos reais de SP/dinheiro/nível extraídos da `elementskill.dll` → `server/data/skills.json`), salvas no banco | ok |
-| Usar habilidades: animação, MP, tempo de preparo, recarga e dano (valores das descrições da `elementskill.dll`) | ok — habilidades de dano; buffs/cura/efeitos ainda só fazem a animação |
-| Barra de atalhos (F1–F8) | salva ao sair pelo menu do jogo (退出游戏) |
-| Armas e armaduras: atributos gerados como no 1.2.6 (`generate_weapon`/`generate_armor`, valores da 0.7.2), equipar/desequipar (clique direito), requisitos, efeito nos atributos, aparência, drops, compra | ok |
-| Distribuição de pontos de atributo (janela do personagem, 确定) | ok |
-| Jogar itens no chão (da mochila ou equipados) e pegá-los de volta; o item fica 300 s no chão, 30 s reservado ao dono (regras do 1.2.6) | ok |
-| Painel "E": meditar (regeneração ×2 como no 1.2.6), 29 emoções, voar com espada voadora/asa (slot 12; a asa gasta MP por segundo), pegar item do chão | ok |
-| Voo acelerado (painel "E"): só com espada voadora; soma a velocidade de aceleração e gasta o tempo da espada (no 1.2.6 o tempo só é gasto acelerando) | ok |
-| Recarregar a espada voadora: arraste pedras de elemento (一元石…完美石) sobre a espada equipada; cada pedra soma `time_per_element` até o máximo | ok |
-| Coleta (minérios, madeira, ervas, baús): 4.427 pontos nas posições do 1.2.6, só os tipos que existem na 0.7.2; precisa da ferramenta do ponto (矿铲, vendida pelos 货郎; baús pedem a chave, que é gasta); tempo, materiais, quantidade, EXP/SP e reaparecimento conforme as regras do 1.2.6 | ok |
-| Painel "E": grupo, negociação e barraca (precisam de outros jogadores) | não implementado |
-| Ornamentos (colar, anéis, pingente...): atributos gerados como no 1.2.6 (`generate_decoration`), equipar nos slots certos (dois anéis), dano/magia/defesa/esquiva/resistências somados ao personagem | ok |
-| Adições aleatórias (附加属性) em armas, armaduras e ornamentos que caem de monstros: quantidade e sorteio do 1.2.6, valores da 0.7.2; as que mudam o próprio item (defesa, dano, resistências, durabilidade, velocidade) e as de atributo do personagem (HP, MP, força, agilidade, precisão, esquiva, resistências, velocidade, crítico...) já têm efeito | ok |
-| Missões (quests): aceitar no NPC (serviço 7), quests automáticas, etapas em ordem/aleatórias, matar monstros (contador), coletar itens, falar com NPC e entregar (serviço 8), recompensas (EXP, SP, dinheiro, itens, quest seguinte), desistir, lista salva no banco — dados do `tasks.data` da 0.7.2, regras do `libtask.so` do 1.2.6 | ok (primeira versão) |
-| Missões: limites de tempo, missões em grupo, recompensas por escala, itens de missão entregues por NPC (serviço 6) | não implementado |
-| Desgaste de durabilidade, outros jogadores | não implementado |
+| Server list, login and encryption | ok |
+| List, create, delete and select characters | ok |
+| Enter the world, HUD (HP/MP/level/attributes) and minimap | ok |
+| Walking, with the position saved on logout | ok |
+| Public chat, interface and help settings | ok |
+| NPCs and monsters at their original positions (1,479 NPCs, 25,995 monsters) | ok |
+| Talking to NPCs (opens the dialog window) | ok |
+| Melee combat (with swing animation), AI (wander, chase, attack), aggressive monsters, EXP, levels, monster respawn | ok |
+| Monster AI with the 1.2.6 server rules: sight (`sight_range`), forgetting the target after `aggro_time` without being hit, giving up beyond `aggro_range`, returning home at 100 m, calling their own faction for help — 0.7.2 values | ok |
+| Player death and resurrection ("回到附近城市" goes to the nearest town/village; the scroll revives in place) | ok |
+| Water: the camera dives, breath bar, drowning (water areas imported from the 1.2.6 `watermap` → `server/data/water.json`) | ok |
+| Teleport through NPCs | server ready (service 5); the client's destination screen does not list the cities yet — use `!ir` |
+| Inventory saved in the database, item and money drops from monsters (real drop tables); loot falls on the ground next to the corpse, reserved for 30 s to the killer (1.2.6 rule) | ok |
+| Potions (instant/gradual healing), 回城香 (return to town), resurrection scroll | ok |
+| Buying/selling at NPCs (real prices from `elements.data`) | implemented, not tested in game yet |
+| Storage (banker → 普通存储服务, or `!armazem`): store/withdraw items and money, saved in the database | ok |
+| Mail (banker → 邮件服务): opens the (empty) inbox; writing/reading letters not yet | partial |
+| NPC services not implemented yet (auction, crafting...) | the server says so in chat and reopens the NPC window; close it to release the character |
+| Learning skills from the class master (real SP/money/level costs extracted from `elementskill.dll` → `server/data/skills.json`), saved in the database | ok |
+| Using skills: animation, MP, preparation time, cooldown and damage (values from the `elementskill.dll` descriptions) | ok — damage skills; buffs/heals/effects only play the animation for now |
+| Shortcut bar (F1–F8) | saved when leaving through the game menu (退出游戏) |
+| Weapons and armor: attributes generated as in 1.2.6 (`generate_weapon`/`generate_armor`, 0.7.2 values), equip/unequip (right click), requirements, effect on attributes, appearance, drops, buying | ok |
+| Spending attribute points (character window, 确定) | ok |
+| Dropping items on the ground (from the bag or equipped) and picking them up again; items stay 300 s on the ground, 30 s reserved to the owner (1.2.6 rules) | ok |
+| "E" panel: meditate (×2 regeneration as in 1.2.6), 29 emotes, flying with a flying sword/wings (slot 12; wings cost MP per second), picking up items | ok |
+| Speed flying ("E" panel): flying swords only; adds the rush speed and spends the sword's time (in 1.2.6 the time is only spent while rushing) | ok |
+| Recharging the flying sword: drag element stones (一元石…完美石) onto the equipped sword; each stone adds `time_per_element` up to the maximum | ok |
+| Gathering (ore, wood, herbs, chests): 4,427 points at the 1.2.6 positions, only the types that exist in 0.7.2; needs the point's tool (矿铲, sold by the 货郎 merchants; chests need their key, which is used up); time, materials, quantity, EXP/SP and respawn follow the 1.2.6 rules | ok |
+| "E" panel: party, trade and personal shop (need other players) | not implemented |
+| Ornaments (necklace, rings, pendant...): attributes generated as in 1.2.6 (`generate_decoration`), equipped in the right slots (two rings), damage/magic/defense/evasion/resistances added to the character | ok |
+| Random addons (附加属性) on weapons, armor and ornaments dropped by monsters: count and roll as in 1.2.6, 0.7.2 values; addons that change the item itself (defense, damage, resistances, durability, speed) and those that change character attributes (HP, MP, strength, agility, accuracy, evasion, resistances, speed, critical...) already take effect | ok |
+| Quests: accept at the NPC (service 7), automatic quests, steps in order/random, killing monsters (counter), collecting items, talking to NPCs and handing in (service 8), rewards (EXP, SP, money, items, follow-up quest), giving up, list saved in the database — 0.7.2 `tasks.data` data, 1.2.6 `libtask.so` rules | ok (first version) |
+| Quests: time limits, party quests, scaled rewards, quest items handed out by NPCs (service 6) | not implemented |
+| Durability wear, other players | not implemented |
 
-### Regras de jogo derivadas do 1.2.6
+### Game rules derived from 1.2.6
 
-O cliente 0.7.2 traz os valores de configuração (classes, ajuste por nível, tabela de EXP, minérios), mas não
-as fórmulas do servidor. As fórmulas foram lidas do servidor 1.2.6 (binário `gs` com símbolos) e aplicadas com
-os **dados da 0.7.2**. Do 1.2.6 vêm só os valores que a 0.7.2 não tem (atributos base do `ptemplate.conf` e a
-perda de EXP do `PLAYER_SECONDLEVEL_CONFIG`):
+The 0.7.2 client contains the configuration values (classes, level adjustment, EXP table, ores), but not the
+server formulas. The formulas were read from the 1.2.6 server (the `gs` binary, with symbols) and applied to the
+**0.7.2 data**. Only the values that 0.7.2 lacks come from 1.2.6 (base attributes from `ptemplate.conf` and the
+EXP loss from `PLAYER_SECONDLEVEL_CONFIG`):
 
-| Regra | Origem 1.2.6 |
+| Rule | 1.2.6 source |
 |---|---|
-| Atributos por classe e nível (HP, MP, dano, defesa, esquiva, precisão, regeneração, velocidade) | `ptemplate.conf` + `CHARRACTER_CLASS_CONFIG`, `property_policy`, `player_template::__LevelUp` |
-| Tabela de EXP, pontos de atributo (5/nível) | `PLAYER_LEVELEXP_CONFIG`, `GetStatusPointPerLevel` |
-| Acerto/erro, redução por defesa, dano mínimo 1 | `AttackJudgement`, `GetDamageReduce`, `DoDamage` |
-| EXP/SP/dinheiro/itens conforme diferença de nível | `PARAM_ADJUST_CONFIG`, `ReceiveExp`, `DropItemFromData` |
-| Regeneração (por segundo, ×4 fora de combate), estado de combate 15 s | `GenHPandMP`, `SetCombatState` |
-| Fôlego (120, −2/s, 15 de dano/s) | `breath_ctrl` |
-| Ressurreição (10% HP/MP, perda de EXP na cidade) | `Resurrect`, `PLAYER_SECONDLEVEL_CONFIG` |
-| IA dos monstros, tempo de renascimento e passeio | `aggro_policy`, `ai_policy`, `npcgen.data`, `ai_rest_task` |
-| Coleta: tempo `Rand(time_min, time_max)`, material por `RandSelect`, quantidade `num1`/`num2`, ferramenta gasta, reaparecimento | `mine_spawner::GenerateMineParam`, `gmatter_mine_imp`, `session_gather` |
-| Espada voadora: tempo gasto só acelerando, recarga por pedra de elemento | `flysword_fly_filter`, `flysword_item::OnCharge` |
-| Missões: entrega, sub-missões, contagem de monstros, conclusão e recompensas | `libtask.so` (biblioteca de missões do servidor, com símbolos e DWARF): `ATaskTempl::CheckDeliverTask`, `DeliverTask`, `CheckKillMonster`, `RecursiveAward`, `DeliverByAwardData`, `NotifyClient`, `OnClientNotify` |
-| Ornamentos e adições dos equipamentos | `generate_decoration`, `generate_equipment_addon_buffer`, `InitAllAddon` (classe de cada adição → `server/data/addons126.json`, gerado por `tools/re/extract_addons126.py`), `EPSA_addon::Activate`, `property_policy` |
+| Attributes per class and level (HP, MP, damage, defense, evasion, accuracy, regeneration, speed) | `ptemplate.conf` + `CHARRACTER_CLASS_CONFIG`, `property_policy`, `player_template::__LevelUp` |
+| EXP table, attribute points (5/level) | `PLAYER_LEVELEXP_CONFIG`, `GetStatusPointPerLevel` |
+| Hit/miss, defense reduction, minimum damage 1 | `AttackJudgement`, `GetDamageReduce`, `DoDamage` |
+| EXP/SP/money/items according to the level difference | `PARAM_ADJUST_CONFIG`, `ReceiveExp`, `DropItemFromData` |
+| Regeneration (per second, ×4 out of combat), 15 s combat state | `GenHPandMP`, `SetCombatState` |
+| Breath (120, −2/s, 15 damage/s) | `breath_ctrl` |
+| Resurrection (10% HP/MP, EXP loss in town) | `Resurrect`, `PLAYER_SECONDLEVEL_CONFIG` |
+| Monster AI, respawn time and wandering | `aggro_policy`, `ai_policy`, `npcgen.data`, `ai_rest_task` |
+| Gathering: time `Rand(time_min, time_max)`, material by `RandSelect`, quantity `num1`/`num2`, tool used up, respawn | `mine_spawner::GenerateMineParam`, `gmatter_mine_imp`, `session_gather` |
+| Flying sword: time spent only while rushing, recharge with element stones | `flysword_fly_filter`, `flysword_item::OnCharge` |
+| Quests: delivery, sub-quests, monster counting, completion and rewards | `libtask.so` (the server quest library, with symbols and DWARF): `ATaskTempl::CheckDeliverTask`, `DeliverTask`, `CheckKillMonster`, `RecursiveAward`, `DeliverByAwardData`, `NotifyClient`, `OnClientNotify` |
+| Ornaments and equipment addons | `generate_decoration`, `generate_equipment_addon_buffer`, `InitAllAddon` (handler class of each addon → `server/data/addons126.json`, generated by `tools/re/extract_addons126.py`), `EPSA_addon::Activate`, `property_policy` |
 
-Valores em `server/data/rules126.json` (gerado por `tools/re/extract_rules126.py`), fórmulas em
-`server/pwserver/rules126.py`; cada trecho do código traz a marca `[1.2.6: função]`.
-No 1.2.6 o dano vem quase todo da arma e a defesa da armadura: equipe-se (`!item <id>`, lojas ou drops).
+Values are in `server/data/rules126.json` (generated by `tools/re/extract_rules126.py`), formulas in
+`server/pwserver/rules126.py`; every piece of code carries the `[1.2.6: function]` tag.
+In 1.2.6 damage comes almost entirely from the weapon and defense from the armor: gear up (`!item <id>`,
+shops or drops).
 
-### Comandos de GM (digite no chat)
+### GM commands (type them in chat)
 
-| Comando | Efeito |
+The command names are Portuguese.
+
+| Command | Effect |
 |---|---|
-| `!locais` | lista os IDs de locais (cidades/vilas) |
-| `!ir <id>`, `!ir <x> <z>` ou `!ir <x> <y> <z>` | teletransporta (id de local, posição no terreno ou altura exata) |
-| `!nivel <n>` | define o nível |
-| `!sp <n>` | define os pontos de habilidade (元神/SP) |
-| `!dinheiro <n>` | define o dinheiro |
-| `!item <id> [qtd] [drop]` | cria um item na mochila (ex.: `!item 1797 5` = 5 poções 中金创药); com `drop` o equipamento vem como drop de monstro, com adições aleatórias |
-| `!cura` | recupera HP/MP |
-| `!pos` | mostra a posição atual |
-| `!npc <nome>` | vai até o NPC mais próximo com esse nome (ex.: `!npc Banqueiro`) |
-| `!armazem` | abre o armazém em qualquer lugar |
-| `!trace` | liga/desliga o registro de todos os comandos que o cliente envia (depuração) |
+| `!locais` | lists the location IDs (cities/villages) |
+| `!ir <id>`, `!ir <x> <z>` or `!ir <x> <y> <z>` | teleports (location id, position on the terrain or exact height) |
+| `!nivel <n>` | sets the level |
+| `!sp <n>` | sets the skill points (元神/SP) |
+| `!dinheiro <n>` | sets the money |
+| `!item <id> [count] [drop]` | creates an item in the bag (e.g. `!item 1797 5` = 5 中金创药 potions); with `drop`, equipment is generated as a monster drop, with random addons |
+| `!cura` | restores HP/MP |
+| `!pos` | shows the current position |
+| `!npc <name>` | goes to the nearest NPC with that name (e.g. `!npc Banqueiro`) |
+| `!armazem` | opens the storage anywhere |
+| `!trace` | toggles logging of every command the client sends (debugging) |
 
-### De onde vêm NPCs e monstros
+### Where NPCs and monsters come from
 
-O cliente 0.7.2 não tem as posições (o `npcgen.data` sempre foi arquivo do servidor). Elas foram
-importadas **uma única vez, como referência**, de um servidor 1.2.6 (máquina virtual `classico.ova`,
-que **não** faz parte deste repositório):
+The 0.7.2 client does not contain the positions (`npcgen.data` has always been a server file). They were
+imported **once, as a reference**, from a 1.2.6 server (the `classico.ova` virtual machine, which is **not** part
+of this repository):
 
-1. `tools/vmfs.py` lê o disco da VM (`.vmdk` + ext4) sem ligar a VM e copia
-   `/PWServer/gamed/config/world/npcgen.data` para `tools/ref126/`.
-2. `tools/import_npcgen.py` cruza os IDs com o `elements.data` da 0.7.2 (os IDs são os mesmos entre
-   as versões; o que não existe em 2005 é ignorado), ajusta as alturas ao terreno da 0.7.2 e grava
-   `server/data/spawns.json`, com o nome em português do 1.2.6 como referência (`name_pt`).
+1. `tools/vmfs.py` reads the VM disk (`.vmdk` + ext4) without starting the VM and copies
+   `/PWServer/gamed/config/world/npcgen.data` to `tools/ref126/`.
+2. `tools/import_npcgen.py` matches the IDs with the 0.7.2 `elements.data` (IDs are the same across versions;
+   whatever did not exist in 2005 is skipped), fits the heights to the 0.7.2 terrain and writes
+   `server/data/spawns.json`, with the 1.2.6 Portuguese name as a reference (`name_pt`).
+3. `tools/import_mines.py` does the same with the resource section of `npcgen.data` (gathering points) and writes
+   `server/data/mines.json`: only the IDs present in the 0.7.2 `MINE_ESSENCE` list; the server places each ore at
+   a random spot inside its area, at the 0.7.2 terrain height.
 
-3. `tools/import_mines.py` faz o mesmo com a seção de recursos do `npcgen.data` (pontos de coleta) e grava
-   `server/data/mines.json`: só os IDs que existem na lista `MINE_ESSENCE` da 0.7.2; o servidor sorteia a
-   posição de cada minério dentro da área, com a altura do terreno da 0.7.2.
+The server and the client only use 0.7.2 files and the tables already generated in `server/data/`; nothing from
+1.2.6 is needed to play.
 
-O servidor e o cliente só usam arquivos da 0.7.2 e as tabelas já geradas em `server/data/`; para jogar
-não é preciso ter nada do 1.2.6.
-
-## Estrutura
+## Layout
 
 ```
 ./
-├─ IniciarJogo.bat            prepara o cliente, abre o servidor e o jogo
-├─ IniciarServidor.bat        só o servidor (-v = registra cada pacote)
-├─ RestaurarClienteOriginal.bat  desfaz as alterações no cliente
-├─ requirements-tools.txt     dependências das ferramentas de engenharia reversa (opcional)
-├─ server/                    servidor (Python 3, só biblioteca padrão)
-│  ├─ pwserver/crypto.py        RC4 + compressor MPPC + derivação de chaves HMAC-MD5
-│  ├─ pwserver/octets.py        serialização GNET (big-endian, CompactUINT)
-│  ├─ pwserver/protocols.py     IDs e layouts de protocolo extraídos do cliente
-│  ├─ pwserver/session.py       handshake, login e personagens
-│  ├─ pwserver/world.py         comandos de jogo (S2C/C2S), combate, IA, itens, coleta...
-│  ├─ pwserver/gamedata.py      leitura do elements.data da 0.7.2
-│  ├─ pwserver/tasks.py         leitura do tasks.data da 0.7.2 (missões)
-│  ├─ pwserver/quests.py        motor de missões
-│  ├─ pwserver/rules126.py      fórmulas derivadas do servidor 1.2.6
-│  ├─ pwserver/equipment.py     geração de armas, armaduras, ornamentos e adições
-│  ├─ config.json               porta e ponto de nascimento padrão
-│  ├─ data/*.json               tabelas derivadas (posições, regras, habilidades, água, minérios, adições)
-│  └─ tests/fake_client.py      cliente de teste em script
+├─ IniciarJogo.bat            prepares the client, starts the server and the game
+├─ IniciarServidor.bat        server only (-v = log every packet)
+├─ RestaurarClienteOriginal.bat  undoes the changes made to the client
+├─ requirements-tools.txt     dependencies of the reverse-engineering tools (optional)
+├─ server/                    server (Python 3, standard library only)
+│  ├─ pwserver/crypto.py        RC4 + MPPC compressor + HMAC-MD5 key derivation
+│  ├─ pwserver/octets.py        GNET serialization (big-endian, CompactUINT)
+│  ├─ pwserver/protocols.py     protocol IDs and layouts extracted from the client
+│  ├─ pwserver/session.py       handshake, login and characters
+│  ├─ pwserver/world.py         game commands (S2C/C2S), combat, AI, items, gathering...
+│  ├─ pwserver/gamedata.py      reader for the 0.7.2 elements.data
+│  ├─ pwserver/tasks.py         reader for the 0.7.2 tasks.data (quests)
+│  ├─ pwserver/quests.py        quest engine
+│  ├─ pwserver/rules126.py      formulas derived from the 1.2.6 server
+│  ├─ pwserver/equipment.py     generation of weapons, armor, ornaments and addons
+│  ├─ config.json               port and default birth point
+│  ├─ data/*.json               derived tables (positions, rules, skills, water, ores, addons)
+│  └─ tests/fake_client.py      scripted test client
 ├─ tools/
-│  ├─ setup_client.py           prepara o cliente 0.7.2 para o servidor local
-│  ├─ pck.py                    extrai e reempacota arquivos .pck do cliente
-│  ├─ import_npcgen.py, import_mines.py, import_water.py   geram server/data a partir do 1.2.6
-│  ├─ vmfs.py                   lê arquivos do disco da VM do servidor 1.2.6 sem ligá-la
-│  ├─ re/                       scripts de engenharia reversa (RTTI, emulação, tabelas de protocolo, DWARF)
-│  └─ uinput.py, screen.ps1, autologin.ps1   automação usada nos testes
-└─ pw-2005/                   cliente do jogo (NÃO incluído; instale aqui a sua cópia)
+│  ├─ setup_client.py           prepares the 0.7.2 client for the local server
+│  ├─ pck.py                    extracts and repacks the client's .pck archives
+│  ├─ import_npcgen.py, import_mines.py, import_water.py   build server/data from 1.2.6
+│  ├─ vmfs.py                   reads files from the 1.2.6 server VM disk without starting it
+│  ├─ re/                       reverse-engineering scripts (RTTI, emulation, protocol tables, DWARF)
+│  └─ uinput.py, screen.ps1, autologin.ps1   automation used for testing
+└─ pw-2005/                   game client (NOT included; install your own copy here)
 ```
 
-As ferramentas de `tools/re` e os importadores precisam dos arquivos do 1.2.6 em `tools/ref126/` e das
-bibliotecas de `requirements-tools.txt` (`python -m venv tools/venv` e `tools\venv\Scripts\pip install -r
-requirements-tools.txt`). Eles **não** são necessários para jogar: as tabelas já geradas estão em `server/data/`.
+The `tools/re` scripts and the importers need the 1.2.6 files in `tools/ref126/` and the libraries in
+`requirements-tools.txt` (`python -m venv tools/venv` and `tools\venv\Scripts\pip install -r
+requirements-tools.txt`). They are **not** needed to play: the generated tables are already in `server/data/`.
 
-## Alterações feitas no cliente
+## Changes made to the client
 
-Feitas por `tools/setup_client.py` e desfeitas por `RestaurarClienteOriginal.bat` (os originais ficam ao lado):
+Applied by `tools/setup_client.py` and undone by `RestaurarClienteOriginal.bat` (the originals are kept next to
+the files):
 
-- `element/dbserver.conf`: endereço `221.192.136.1` → `127.0.0.1` (original em `dbserver.conf.orig`).
-- `element/configs.pck`: `configs\serverlist.txt` vem vazio no beta. Passa a conter
-  `Servidor Local<TAB>29000:127.0.0.1` (original em `configs.pck.bak`). O formato é **porta:ip**.
-- `element/userdata/SystemSettings.ini`: modo janela, 1024×768 (só se o arquivo ainda não existir).
+- `element/dbserver.conf`: address `221.192.136.1` → `127.0.0.1` (original in `dbserver.conf.orig`).
+- `element/configs.pck`: `configs\serverlist.txt` is empty in the beta. It now contains
+  `Servidor Local<TAB>29000:127.0.0.1` (original in `configs.pck.bak`). The format is **port:ip**.
+- `element/userdata/SystemSettings.ini`: window mode, 1024×768 (only if the file does not exist yet).
 
-## Descobertas da engenharia reversa
+## Reverse-engineering findings
 
-**Arquivos `.pck` (Angelica Engine v2.0.2).** O fim do arquivo traz as assinaturas `0xFDFDFEEE`
-e `0xF00DBEEF`. O offset da tabela de arquivos está ofuscado com XOR `0xA8937462`. Cada entrada
-da tabela tem dois tamanhos (XOR `0xA8937462` e `0xF1A43653`), seguidos dos 276 bytes da entrada
-comprimidos com zlib. Os arquivos também vêm em zlib. Exemplos de uso:
+**`.pck` archives (Angelica Engine v2.0.2).** The end of the file holds the signatures `0xFDFDFEEE` and
+`0xF00DBEEF`. The file table offset is obfuscated with XOR `0xA8937462`. Each table entry has two sizes (XOR
+`0xA8937462` and `0xF1A43653`), followed by the 276-byte entry compressed with zlib. The files themselves are
+zlib-compressed too. Examples:
 
 ```
 tools\venv\Scripts\python tools\pck.py list    pw-2005\element\configs.pck
 tools\venv\Scripts\python tools\pck.py extract pw-2005\element\interfaces.pck unpacked\interfaces
-tools\venv\Scripts\python tools\pck.py replace pw-2005\element\configs.pck configs\serverlist.txt arquivo.txt
+tools\venv\Scripts\python tools\pck.py replace pw-2005\element\configs.pck configs\serverlist.txt file.txt
 ```
 
-**Rede (framework GNET da Wanmei).** Cada pacote é `CompactUINT tipo + CompactUINT tamanho + dados`.
+**Network (Wanmei's GNET framework).** Every packet is `CompactUINT type + CompactUINT size + data`.
 
 1. S→C `Challenge(0x01)` = `{Octets nonce, int version=0x702}`.
-2. C→S `Response(0x02)` = `{Octets usuário, Octets HMAC_MD5(MD5(usuário+senha), nonce)}`.
-   Nesta versão, Response é 2 e KeyExchange é 3, o contrário das versões posteriores.
-3. S→C `KeyExchange(0x03)` = `{Octets nonce_s, byte}`. A partir daí, C→S é cifrado com
-   `RC4(HMAC_MD5(usuário, response ‖ nonce_s))`.
-4. C→S `KeyExchange` = `{nonce_c}`. A partir daí, S→C é comprimido com MPPC e cifrado com
-   `RC4(HMAC_MD5(usuário, response ‖ nonce_c))`.
-   As chaves dependem da resposta HMAC, e não do hash da senha. Por isso o servidor aceita qualquer senha.
-5. Depois vêm `OnlineAnnounce(4)`, `RoleList(0x52)/_Re(0x53)`, `CreateRole(0x54)/_Re(0x55)`,
-   `SelectRole(0x46)/_Re(0x47)` e `EnterWorld(0x48)`.
-6. O jogo trafega em `GamedataSend(0x22)` = `{Octets [u16 cmd][struct little-endian]}`.
+2. C→S `Response(0x02)` = `{Octets user, Octets HMAC_MD5(MD5(user+password), nonce)}`.
+   In this version Response is 2 and KeyExchange is 3, the opposite of later versions.
+3. S→C `KeyExchange(0x03)` = `{Octets nonce_s, byte}`. From then on C→S is encrypted with
+   `RC4(HMAC_MD5(user, response ‖ nonce_s))`.
+4. C→S `KeyExchange` = `{nonce_c}`. From then on S→C is MPPC-compressed and encrypted with
+   `RC4(HMAC_MD5(user, response ‖ nonce_c))`.
+   The keys depend on the HMAC response, not on the password hash. That is why the server accepts any password.
+5. Then come `OnlineAnnounce(4)`, `RoleList(0x52)/_Re(0x53)`, `CreateRole(0x54)/_Re(0x55)`,
+   `SelectRole(0x46)/_Re(0x47)` and `EnterWorld(0x48)`.
+6. The game runs over `GamedataSend(0x22)` = `{Octets [u16 cmd][little-endian struct]}`.
 
-**Sequência para entrar no mundo:**
+**Entering the world:**
 
-1. O servidor envia `SELF_INFO_1 (0x08)`.
-2. O cliente pede `GET_ALL_DATA (C2S 0x27)`.
-3. O servidor responde com `SELF_INFO_00 (0x26)`, `SELF_GET_PROPERTY (0x32)`, inventários (`0x2B`),
-   dinheiro (`0x52`) e `TASK_DATA (0x69)`.
-4. `TASK_DATA` faz o cliente enviar `GetUIConfig`. O `GetUIConfig_Re` fecha a tela
-   "正在进入完美世界……请稍候" (Entrando no Perfect World… aguarde).
+1. The server sends `SELF_INFO_1 (0x08)`.
+2. The client asks for `GET_ALL_DATA (C2S 0x27)`.
+3. The server answers with `SELF_INFO_00 (0x26)`, `SELF_GET_PROPERTY (0x32)`, inventories (`0x2B`),
+   money (`0x52`) and `TASK_DATA (0x69)`.
+4. `TASK_DATA` makes the client send `GetUIConfig`. `GetUIConfig_Re` closes the
+   "正在进入完美世界……请稍候" screen (Entering Perfect World… please wait).
 
-As tabelas completas estão em `tools/re`: `s2c_table.txt` (211 comandos S2C com tamanhos),
-`c2s_table.txt` e `host_msgs.txt`.
+The full tables are in `tools/re`: `s2c_table.txt` (211 S2C commands with sizes), `c2s_table.txt` and
+`host_msgs.txt`.
 
-A criptografia (RC4 e MPPC) foi validada executando as classes de segurança do próprio cliente no
-emulador Unicorn (`tools/re/test_crypto.py`, `test_mppc.py`).
+The cryptography (RC4 and MPPC) was validated by running the client's own security classes in the Unicorn
+emulator (`tools/re/test_crypto.py`, `test_mppc.py`).
 
-## Desinstalar
+## Uninstall
 
-Rode `RestaurarClienteOriginal.bat` e apague a pasta do repositório. Nada é instalado fora dela.
+Run `RestaurarClienteOriginal.bat` and delete the repository folder. Nothing is installed outside it.
 
-## Fontes sobre o jogo
+## Sources about the game
 
 - [Perfect World (video game) — Wikipedia](https://en.wikipedia.org/wiki/Perfect_World_(video_game))
-- [Perfect World Games (empresa) — Wikipedia](https://en.wikipedia.org/wiki/Perfect_World_Games)
+- [Perfect World Games (company) — Wikipedia](https://en.wikipedia.org/wiki/Perfect_World_Games)
 - [17173 — 网游厂商编年史:完美世界八年历程回顾](https://news.17173.com/content/2012-11-05/20121105100638325_1.shtml)
