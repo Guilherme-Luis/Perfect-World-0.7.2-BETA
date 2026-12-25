@@ -5,7 +5,7 @@ $py = Join-Path $PSScriptRoot "venv\Scripts\python.exe"
 $u = Join-Path $PSScriptRoot "uinput.py"
 Get-Process elementclient -ErrorAction SilentlyContinue | Stop-Process -Force
 Start-Sleep 1
-Start-Process -FilePath "$root\pw-2005\element\elementclient.exe" -WorkingDirectory "$root\pw-2005\element"
+Start-Process -FilePath "$root\pw-2005\element\elementclient.exe" -ArgumentList "game:pw" -WorkingDirectory "$root\pw-2005\element"
 Start-Sleep 14
 & $py $u click 512 542          # dismiss notice (OK)
 Start-Sleep 2

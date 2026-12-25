@@ -6,13 +6,17 @@ Changes made (the originals are kept next to the files and RestaurarClienteOrigi
   element/configs.pck                   configs\\serverlist.txt = "Servidor Local<TAB>29000:127.0.0.1"
                                                                                   (copy: configs.pck.bak)
   element/userdata/SystemSettings.ini   window mode 1024x768 (only when the file does not exist yet)
+  element/userdata/currentserver.ini    "Servidor Local" already chosen: without it this beta crashes on its
+                                        server selection screen (only when the file does not exist yet)
+The game must be started with the argument  game:pw  (as its launcher does), see IniciarJogo.bat.
 
 usage: python tools/setup_client.py [client folder]      (default: ./pw-2005)
 """
 import hashlib, os, re, subprocess, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-EXE_SHA256 = '62fffe93b85c5312c15cd43c483b44e5b6b9bb9a2c6a38744f97f1f21cda4379'   # elementclient.exe 0.7.2 build 1137
+EXE_SHA256 = {'619163f5adda30c98ecb4b3eebf1bf3d44c4b7b0c618007a0d3b14d4cfe1cdc1',   # 0.7.2 build 1137, as on the CDs
+              '62fffe93b85c5312c15cd43c483b44e5b6b9bb9a2c6a38744f97f1f21cda4379'}   # same, launcher check removed
 SERVERLIST = b'Servidor Local\t29000:127.0.0.1\r\n'
 SETTINGS = '''[Video]
 Level = 0
@@ -52,14 +56,16 @@ def sha256(path):
 
 
 def main():
+    if hasattr(sys.stdout, 'reconfigure'):
+        sys.stdout.reconfigure(errors='replace')     # Windows consoles may not show Chinese paths
     client = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, 'pw-2005'))
     el = os.path.join(client, 'element')
     exe = os.path.join(el, 'elementclient.exe')
     if not os.path.exists(exe):
         print('ERRO: cliente nao encontrado em %s' % el)
-        print('Instale o cliente 0.7.2 (instalador PW_DISK1\\install.exe) na pasta pw-2005 deste repositorio.')
+        print('Rode tools/install_client.py (instala a partir do zip ou dos CDs do cliente 0.7.2).')
         return 1
-    if sha256(exe) != EXE_SHA256:
+    if sha256(exe) not in EXE_SHA256:
         print('AVISO: elementclient.exe nao e o 0.7.2 build 1137 testado; o protocolo pode nao bater.')
 
     # 1. server address
@@ -95,6 +101,10 @@ def main():
         os.makedirs(os.path.dirname(ini), exist_ok=True)
         open(ini, 'w').write(SETTINGS)
         print('SystemSettings.ini -> janela 1024x768')
+    cur = os.path.join(el, 'userdata', 'currentserver.ini')
+    if not os.path.exists(cur):
+        open(cur, 'wb').write(b'[Server]\r\nCurrentServer = Servidor Local\r\n\r\n')
+        print('currentserver.ini -> Servidor Local')
     print('Cliente pronto: %s' % el)
     return 0
 

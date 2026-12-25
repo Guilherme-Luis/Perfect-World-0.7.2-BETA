@@ -21,9 +21,11 @@
 - **Windows** (the 2005 client is a 32-bit Windows executable; tested on Windows 11).
 - **Python 3.10 or newer** on the PATH (`py` or `python`). The server only uses the standard library:
   nothing to install with `pip`.
-- **The 0.7.2 build 1137 public beta client** (`完美世界公测客户端`, three CDs `PW_DISK1..3`). It is not
-  distributed here: use your own copy. The tested executable has SHA-256
-  `62fffe93b85c5312c15cd43c483b44e5b6b9bb9a2c6a38744f97f1f21cda4379`.
+- **Your own copy of the 0.7.2 build 1137 public beta client**: the archive `完美世界公测客户端.zip` or the three
+  CD folders `PW_DISK1`, `PW_DISK2`, `PW_DISK3`. It is not distributed here. Every file can be checked against
+  [`tools/client_0.7.2_build1137.sha256`](tools/client_0.7.2_build1137.sha256) (SHA-256 of the 1,232 files
+  installed from the CDs; `elementclient.exe` =
+  `619163f5adda30c98ecb4b3eebf1bf3d44c4b7b0c618007a0d3b14d4cfe1cdc1`).
 
 ## How to run
 
@@ -31,14 +33,21 @@
    ```
    git clone https://github.com/Guilherme-Luis/Perfect-World-0.7.2-BETA.git
    ```
-2. Install the client inside it, in the **`pw-2005`** folder: run `PW_DISK1\install.exe` and choose
-   `<repository folder>\pw-2005` as the destination (the executable ends up in `pw-2005\element\elementclient.exe`).
-3. Double-click **`IniciarJogo.bat`** ("start game"). On the first run it prepares the client
-   (`tools/setup_client.py`, see [Changes made to the client](#changes-made-to-the-client)); then it opens the
-   server in its own window and starts the game.
-4. On the beta notice click **确定** (OK). The first time, choose **Servidor Local** and click **选择** (select).
+2. Put your copy of the client in the repository folder: the file **`完美世界公测客户端.zip`** (any `.zip` holding
+   `PW_DISK1/data1.cab` works) or the folders **`PW_DISK1`**, **`PW_DISK2`**, **`PW_DISK3`**.
+3. Double-click **`IniciarJogo.bat`** ("start game"). On the first run it:
+   - installs the client into `pw-2005` straight from the archive, without running the 2005 installer
+     (`tools/install_client.py`, about a minute), and checks every file against the SHA-256 list;
+   - prepares it for the local server and window mode (`tools/setup_client.py`, see
+     [Changes made to the client](#changes-made-to-the-client));
+   - opens the server in its own window and starts the game.
+4. On the beta notice click **确定** (OK). "Servidor Local" is already selected.
 5. Type any user name and password and click **进入游戏** (enter game): the account is created on the spot (the
    server accepts any password). Create a character with **创建角色**, type a name, **确定**, then **进入游戏**.
+
+The client is started as `elementclient.exe game:pw`, the argument its original launcher passes; started without
+it, the game only says "请运行Launcher来启动游戏" (please start the game from the Launcher). The executable itself
+is not modified.
 
 To start only the server, use `IniciarServidor.bat` (with `-v` it logs every packet). Accounts, characters,
 positions and interface settings are stored in `server/data/pw.db` (SQLite, created on the first run).
@@ -172,6 +181,8 @@ The server and the client only use 0.7.2 files and the tables already generated 
 │  ├─ data/*.json               derived tables (positions, rules, skills, water, ores, addons)
 │  └─ tests/fake_client.py      scripted test client
 ├─ tools/
+│  ├─ install_client.py         installs the client from its zip/CDs (and --verify checks an installed one)
+│  ├─ client_0.7.2_build1137.sha256   SHA-256 of every file of the original client
 │  ├─ setup_client.py           prepares the 0.7.2 client for the local server
 │  ├─ pck.py                    extracts and repacks the client's .pck archives
 │  ├─ import_npcgen.py, import_mines.py, import_water.py   build server/data from 1.2.6
@@ -194,8 +205,18 @@ the files):
 - `element/configs.pck`: `configs\serverlist.txt` is empty in the beta. It now contains
   `Servidor Local<TAB>29000:127.0.0.1` (original in `configs.pck.bak`). The format is **port:ip**.
 - `element/userdata/SystemSettings.ini`: window mode, 1024×768 (only if the file does not exist yet).
+- `element/userdata/currentserver.ini`: "Servidor Local" already selected (only if the file does not exist yet).
+  Without it this beta crashes as soon as its server selection screen opens.
+
+To check that an installed client still matches the CDs: `py -3 tools\install_client.py --verify`.
 
 ## Reverse-engineering findings
+
+**Client installer (`data1.cab` + `data2.cab` + `data3.cab`).** The three files are one continuous stream: a
+32-byte header (`u32` entry count, `u64` total size, `u32` number of cabs...), then every entry as
+`{wchar name[256], u32 type (0 folder, 1 file), u32 blocks}` followed, for files, by blocks of
+`{u32 compressed size, u32 original size (51,200), zlib data}`. `tools/install_client.py` reads it directly
+from the zip.
 
 **`.pck` archives (Angelica Engine v2.0.2).** The end of the file holds the signatures `0xFDFDFEEE` and
 `0xF00DBEEF`. The file table offset is obfuscated with XOR `0xA8937462`. Each table entry has two sizes (XOR
