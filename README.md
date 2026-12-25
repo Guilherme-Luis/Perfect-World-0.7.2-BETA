@@ -49,9 +49,9 @@
 
    You can run the file verification again at any time, without reinstalling the client:
    ```
-   py -3 tools\\install_client.py --verify
+   py -3 tools\install_client.py --verify
    ```
-4. On the beta notice click **确定** (OK). "Servidor Local" is already selected.
+4. On the beta notice click **确定** (OK). The server "Local" is already selected.
 5. Type any user name and password and click **进入游戏** (enter game): the account is created on the spot (the
    server accepts any password). Create a character with **创建角色**, type a name, **确定**, then **进入游戏**.
 
@@ -213,10 +213,13 @@ the files):
 
 - `element/dbserver.conf`: address `221.192.136.1` → `127.0.0.1` (original in `dbserver.conf.orig`).
 - `element/configs.pck`: `configs\serverlist.txt` is empty in the beta. It now contains
-  `Servidor Local<TAB>29000:127.0.0.1` (original in `configs.pck.bak`). The format is **port:ip**.
+  `Local<TAB>29000:127.0.0.1` (original in `configs.pck.bak`). The format is **port:ip**. The name must stay
+  short (about 9 characters at most): the server selection window builds each row with
+  `swprintf(wchar_t buf[20], L"%s\t%s\t???", name, ping)`, and a longer name overflows that buffer and crashes
+  the client as soon as the list is opened.
 - `element/userdata/SystemSettings.ini`: window mode, 1024×768 (only if the file does not exist yet).
-- `element/userdata/currentserver.ini`: "Servidor Local" already selected (only if the file does not exist yet).
-  Without it this beta crashes as soon as its server selection screen opens.
+- `element/userdata/currentserver.ini`: "Local" already selected (written when the file does not exist yet, or
+  when it still names "Servidor Local", the old name that caused the crash above).
 
 To check that an installed client still matches the CDs: `py -3 tools\install_client.py --verify`.
 

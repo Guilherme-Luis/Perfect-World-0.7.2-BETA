@@ -3,11 +3,15 @@
 The client is NOT part of this repository: install it yourself into ./pw-2005 (see README).
 Changes made (the originals are kept next to the files and RestaurarClienteOriginal.bat puts them back):
   element/dbserver.conf                 address 221.192.136.1 -> 127.0.0.1        (copy: dbserver.conf.orig)
-  element/configs.pck                   configs\\serverlist.txt = "Servidor Local<TAB>29000:127.0.0.1"
+  element/configs.pck                   configs\\serverlist.txt = "Local<TAB>29000:127.0.0.1"
                                                                                   (copy: configs.pck.bak)
   element/userdata/SystemSettings.ini   window mode 1024x768 (only when the file does not exist yet)
-  element/userdata/currentserver.ini    "Servidor Local" already chosen: without it this beta crashes on its
-                                        server selection screen (only when the file does not exist yet)
+  element/userdata/currentserver.ini    "Local" already chosen (written when missing or still naming an old
+                                        server name of this script)
+The server name must stay short: the server selection window rebuilds each row with
+swprintf(wchar_t buf[20], L"%s\t%s\t???", name, L"<ping>ms") (elementclient.exe 0x4f6380), so
+name + ping text + 6 characters must fit in 20. A longer name ("Servidor Local", 14) overflows that stack
+buffer and the client crashes as soon as the list is opened.
 The game must be started with the argument  game:pw  (as its launcher does), see IniciarJogo.bat.
 
 usage: python tools/setup_client.py [client folder]      (default: ./pw-2005)
@@ -17,7 +21,9 @@ import hashlib, os, re, subprocess, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 EXE_SHA256 = {'619163f5adda30c98ecb4b3eebf1bf3d44c4b7b0c618007a0d3b14d4cfe1cdc1',   # 0.7.2 build 1137, as on the CDs
               '62fffe93b85c5312c15cd43c483b44e5b6b9bb9a2c6a38744f97f1f21cda4379'}   # same, launcher check removed
-SERVERLIST = b'Servidor Local\t29000:127.0.0.1\r\n'
+SERVER_NAME = 'Local'          # at most ~9 characters, see the docstring
+OLD_NAMES = ('Servidor Local',)
+SERVERLIST = SERVER_NAME.encode('ascii') + b'\t29000:127.0.0.1\r\n'
 SETTINGS = '''[Video]
 Level = 0
 Sight = 0
@@ -83,7 +89,7 @@ def main():
     pck_tool = os.path.join(ROOT, 'tools', 'pck.py')
     listed = subprocess.run([sys.executable, pck_tool, 'cat', pck, 'configs\\serverlist.txt'],
                             capture_output=True).stdout
-    if SERVERLIST.strip() not in listed:
+    if [l.strip() for l in listed.splitlines() if l.strip()] != [SERVERLIST.strip()]:
         if not os.path.exists(pck + '.bak'):
             open(pck + '.bak', 'wb').write(open(pck, 'rb').read())
         tmp = os.path.join(ROOT, "server", "client_files", "serverlist.txt")
@@ -93,7 +99,7 @@ def main():
         if r.returncode:
             print('ERRO ao gravar a lista de servidores em configs.pck')
             return 1
-        print('configs.pck -> lista de servidores "Servidor Local" (127.0.0.1:29000)')
+        print('configs.pck -> lista de servidores "%s" (127.0.0.1:29000)' % SERVER_NAME)
 
     # 3. window mode on the first run
     ini = os.path.join(el, 'userdata', 'SystemSettings.ini')
@@ -102,9 +108,10 @@ def main():
         open(ini, 'w').write(SETTINGS)
         print('SystemSettings.ini -> janela 1024x768')
     cur = os.path.join(el, 'userdata', 'currentserver.ini')
-    if not os.path.exists(cur):
-        open(cur, 'wb').write(b'[Server]\r\nCurrentServer = Servidor Local\r\n\r\n')
-        print('currentserver.ini -> Servidor Local')
+    old = open(cur, 'rb').read() if os.path.exists(cur) else None
+    if old is None or any(('= ' + n).encode('ascii') in old for n in OLD_NAMES):
+        open(cur, 'wb').write(b'[Server]\r\nCurrentServer = %s\r\n\r\n' % SERVER_NAME.encode('ascii'))
+        print('currentserver.ini -> %s' % SERVER_NAME)
     print('Cliente pronto: %s' % el)
     return 0
 
