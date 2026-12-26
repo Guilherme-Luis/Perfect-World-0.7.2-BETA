@@ -224,8 +224,9 @@ def regen_tick(cur, acc, gen, maximum, in_combat):
     return max(0, min(cur, maximum)), acc
 
 
-def death_exp_loss(level, sec_level=0):
+def death_exp_loss(level, sec_level=0, lvlup=None):
     """[1.2.6: gplayer_imp::Resurrect + player_template::GetResurrectExpReduce] town resurrection loses
-    exp_lost[sec_level] of the level's experience (PLAYER_SECONDLEVEL_CONFIG)."""
+    exp_lost[sec_level] of the level's experience (PLAYER_SECONDLEVEL_CONFIG).  `lvlup` = the experience of
+    the level in the client's own table (World.exp_to_next); without it, the 1.2.6 table."""
     ratio = EXP_LOST[sec_level] if 0 <= sec_level < len(EXP_LOST) else 0.0
-    return _round(lvlup_exp(level) * ratio)
+    return _round((lvlup if lvlup is not None else lvlup_exp(level)) * ratio)

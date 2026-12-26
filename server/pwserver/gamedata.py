@@ -282,6 +282,10 @@ class GameData:
             c = struct.unpack_from('<I', d, q)[0]
             tail[name] = (q + 4, c, sz)
             q += 4 + c * sz
+        # experience from level n to n+1: PLAYER_LEVELEXP_CONFIG id 202 玩家升级曲线表1 (id, name, int exp[150] at
+        # +0x44); the same 150 values as the 1.2.6 table (55, 220, 495 ... 23940000)
+        off, cnt, sz = tail['PLAYER_LEVELEXP_CONFIG']
+        self.level_exp = list(struct.unpack_from('<150i', d, off + 0x44)) if cnt else []
         self.mines = {}
         off, cnt, sz = tail['MINE_ESSENCE']
         for k in range(cnt):

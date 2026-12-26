@@ -91,10 +91,6 @@ RETURN_HOME_RANGE = R.RETURN_HOME_RANGE
 NPC_ID_BASE = 0x80000000
 
 
-def exp_to_next(level):
-    return R.lvlup_exp(level)                       # [1.2.6: player_template::GetLvlupExp]
-
-
 def dist2d(a, b):
     return math.hypot(a[0] - b[0], a[2] - b[2])
 
@@ -1204,6 +1200,16 @@ class World:
             p.cast = None
             p.s.send_game(self.cmd(S2C.SKILL_END))
 
+    @staticmethod
+    def skill_max_level(sk):
+        """Real number of levels: elementskill.dll may answer one level past the last with all requirements 0
+        (飞行器精通); only a free first level is a real all-zero level."""
+        lv = sk['levels']
+        n = len(lv)
+        while n > 1 and list(lv[n - 1][:3]) == [0, 0, 0]:
+            n -= 1
+        return n
+
     def send_skills(self, p):
         # SKILL_DATA: int count; {i16 id; i8 level; i16 ability}[count] (passed to ElementSkill::LoadSkillData)
         b = LE().u32(len(p.skills))
@@ -1220,7 +1226,7 @@ class World:
             self.system_msg(p, f'habilidade {sid} desconhecida')
             return True
         lv = p.skills.get(sid, 0) + 1
-        if lv > len(sk['levels']):
+        if lv > self.skill_max_level(sk):
             self.system_msg(p, f"{sk['name']} ja esta no nivel maximo")
             return True
         req_level, sp, money, book = sk['levels'][lv - 1]
@@ -1482,14 +1488,24 @@ class World:
                     p.s.send_game(self.cmd(S2C.OBJECT_LEAVE_SLICE, LE().u32(nid).bytes()))
         asyncio.get_running_loop().create_task(remove_corpse())
 
+    def exp_to_next(self, level):
+        """Experience from `level` to level+1: the 0.7.2 table (elements.data PLAYER_LEVELEXP_CONFIG id 202,
+        same values as 1.2.6); the 1.2.6 one (rules126.lvlup_exp) only if the table is missing."""
+        t = self.gd.level_exp
+        return t[level - 1] if 1 <= level <= len(t) and t[level - 1] > 0 else R.lvlup_exp(level)
+
+    @property
+    def max_level(self):
+        return len(self.gd.level_exp) or 150
+
     def gain_exp(self, p, exp, sp):
         """[1.2.6: gplayer_imp::ReceiveExp / IncExp]"""
         p.exp += exp
         p.sp += sp
         p.s.send_game(self.cmd(S2C.RECEIVE_EXP, LE().u16(min(exp, 65535)).u16(min(sp, 65535)).bytes()))
         leveled = False
-        while p.exp >= exp_to_next(p.level):
-            p.exp -= exp_to_next(p.level)
+        while p.level < self.max_level and p.exp >= self.exp_to_next(p.level):
+            p.exp -= self.exp_to_next(p.level)
             p.level += 1
             leveled = True
         if leveled:
@@ -1542,7 +1558,7 @@ class World:
         p.hp = max(1, int(p.max_hp * R.RESURRECT_HP_MP + 0.5))
         p.mp = int(p.max_mp * R.RESURRECT_HP_MP + 0.5)
         if not in_place:
-            lost = R.death_exp_loss(p.level)
+            lost = R.death_exp_loss(p.level, lvlup=self.exp_to_next(p.level))
             p.exp = max(0, p.exp - lost)
             log.info('%s loses %d exp', p.name, lost)
         if in_place:
@@ -1787,7 +1803,7 @@ class World:
             elif c == 'locais':
                 self.system_msg(p, ' '.join(f"{t['id']}={t['name']}" for t in self.targets.values()))
             elif c in ('nivel', 'level'):
-                p.level = max(1, min(150, int(a[1]))); p.exp = 0; p.recalc()
+                p.level = max(1, min(self.max_level, int(a[1]))); p.exp = 0; p.recalc()
                 p.hp, p.mp = p.max_hp, p.max_mp
                 self.send_ext_props(p); self.send_self_info_00(p)
             elif c == 'sp':
