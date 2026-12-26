@@ -79,6 +79,7 @@ the heights match the 0.7.2 terrain exactly.
 | Talking to NPCs (opens the dialog window) | ok |
 | Melee combat (with swing animation), AI (wander, chase, attack), aggressive monsters, EXP, levels, monster respawn | ok |
 | Monster AI with the 1.2.6 server rules: sight (`sight_range`), forgetting the target after `aggro_time` without being hit, giving up beyond `aggro_range`, returning home at 100 m, calling their own faction for help — 0.7.2 values | ok |
+| Monsters move according to where they live (`MONSTER_ESSENCE` +0x344: 0 ground, 1 water, 2 air): ground ones walk on the ground, water ones stay in the client's own water areas (`maps/world/bsdata`, 103 areas; shore spawns moved to the nearest water), flyers keep flying | ok |
 | Player death and resurrection ("回到附近城市" goes to the nearest town/village; the scroll revives in place) | ok |
 | Water: the camera dives, breath bar, drowning (water areas imported from the 1.2.6 `watermap` → `server/data/water.json`) | ok |
 | Teleport through NPCs | server ready (service 5); the client's destination screen does not list the cities yet — use `!ir` |

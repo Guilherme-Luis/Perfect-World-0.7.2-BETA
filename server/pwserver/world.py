@@ -4,6 +4,7 @@ from .octets import LE, from_utf16, Writer
 from . import protocols as P
 from .gamedata import GameData
 from .terrain import Terrain
+from .water import WaterMap
 from . import spawns as SP
 from .precinct import Precincts
 from .inventory import Inventory
@@ -211,14 +212,36 @@ class World:
         t0 = time.time()
         self.gd = GameData(os.path.join(el, 'data', 'elements.data'))
         self.terrain = Terrain(os.path.join(el, 'maps', 'world'))
+        # the client's own water areas (maps/world/bsdata): where water monsters may swim
+        self.sea = WaterMap(os.path.join(el, 'maps', 'world'))
         specs = SP.load_or_generate(os.path.join(server.data_dir, 'spawns.json'), self.gd, self.terrain,
                                     os.path.join(el, 'maps', 'world'))
+        dry = 0
         for k, spec in enumerate(specs):
             templ = self.gd.monsters.get(spec['tid']) if spec['kind'] == 'monster' else None
             n = Npc(NPC_ID_BASE | (k + 1), spec, templ)
+            g = self.terrain.height(n.home[0], n.home[2]) if templ is not None else None
+            if g is not None and templ.habitat == 0:
+                # ground monsters stand on the ground: tools/import_npcgen.py gave every member of a spread npcgen
+                # area the centre height when the centre was above the 0.7.2 terrain, so members spread down a
+                # slope (and spots whose 1.2.6 ground was higher) hung in the air
+                n.home[1] = g             # (and walking always follows the terrain: see npc_move)
+                n.pos = list(n.home)
+            elif g is not None and templ.habitat == 2:
+                n.home[1] = max(n.home[1], g + 1.0)     # flyers stay off the ground
+                n.pos = list(n.home)
+            elif g is not None and templ.habitat == 1:
+                spot = self.water_spot(n.home[0], n.home[2])
+                if spot is None:
+                    dry += 1            # a fish on dry land with no water within 40 m: not spawned
+                    continue
+                x, z, s = spot           # on the shore: moved to the nearest water
+                n.home = [x, min(n.home[1], s) if (x, z) == (n.home[0], n.home[2]) else s - 0.3, z]
+                n.pos = list(n.home)
             self.npcs[n.nid] = n
             self.grid.setdefault(self._cell(n.home), []).append(n)
-        log.info('world: %d npcs/monsters loaded in %.1fs', len(self.npcs), time.time() - t0)
+        log.info('world: %d npcs/monsters loaded in %.1fs (%d water monsters on dry land not spawned, %d water areas)',
+                 len(self.npcs), time.time() - t0, dry, len(self.sea.areas))
         self.dead = {}                  # nid -> Npc waiting to respawn
         self.matters = {}               # items on the ground and gathering points: id -> dict
         self.matter_seq = 0
@@ -645,6 +668,18 @@ class World:
     def npc_hp(self, n):
         return self.cmd(S2C.NPC_INFO_00, LE().u32(n.nid).i32(max(0, n.hp)).i32(n.max_hp).bytes())
 
+    def water_spot(self, x, z):
+        """(x, z, surface) of swimmable water at or nearest to (x, z) within 40 m, else None."""
+        for r in (0, 8, 16, 24, 32, 40):
+            for k in range(1 if r == 0 else 16):
+                a = k * math.pi / 8
+                px, pz = x + r * math.cos(a), z + r * math.sin(a)
+                s = self.sea.height(px, pz)
+                g = self.terrain.height(px, pz)
+                if s is not None and g is not None and g <= s - 0.3:
+                    return px, pz, s
+        return None
+
     def npc_step(self, n, dest, speed, run, stop_short=0.0):
         """Move toward dest at most ~1.2 s of travel (the client snaps moves longer than 15 m)."""
         d = dist2d(n.pos, dest) - stop_short
@@ -653,20 +688,26 @@ class World:
         step = min(d, max(2.0, speed * 1.2))
         tot = dist2d(n.pos, dest)
         k = step / tot if tot > 0 else 0
-        self.npc_move(n, [n.pos[0] + (dest[0] - n.pos[0]) * k, n.pos[1], n.pos[2] + (dest[2] - n.pos[2]) * k], speed, run)
-        return True
+        return self.npc_move(n, [n.pos[0] + (dest[0] - n.pos[0]) * k, n.pos[1] + (dest[1] - n.pos[1]) * k,
+                                 n.pos[2] + (dest[2] - n.pos[2]) * k], speed, run)
 
     def npc_move(self, n, dest, speed, run=False):
+        """Move by the monster's habitat (elements.data MONSTER_ESSENCE +0x344). False: the move is refused."""
         d = dist2d(n.pos, dest)
         ms = int(d / max(speed, 0.1) * 1000)
-        n.dir = dir_byte(n.pos, dest)
         y = self.terrain.height(dest[0], dest[2])
-        hh = self.terrain.height(n.home[0], n.home[2])
-        if y is None:
+        habitat = n.templ.habitat if n.templ is not None else 0
+        if habitat == 2:                    # air: keep flying (wander at the spawn altitude, dive to a target)
+            y = max((y if y is not None else dest[1]) + 1.0, dest[1])
+        elif habitat == 1:                  # water: never leave it; at most up to the surface
+            surface = self.sea.height(dest[0], dest[2])
+            if surface is None or (y is not None and y > surface - 0.3):
+                return False                # dry land (or too shallow to swim)
+            y = min(max(y, dest[1]) if y is not None else dest[1], surface)
+        elif y is None:
             y = dest[1]
-        elif hh is not None and n.home[1] - hh > 1.5 and dist2d(dest, n.home) < 25:
-            y = max(y, n.home[1])           # spawned on a platform/bridge/floor: stay on it
         dest = [dest[0], y, dest[2]]
+        n.dir = dir_byte(n.pos, dest)
         pkt = self.cmd(S2C.OBJECT_MOVE, LE().u32(n.nid).f32(dest[0]).f32(dest[1]).f32(dest[2])
                        .u16(min(ms, 65000)).i16(int(speed * 256)).u8(1 if run else 0).bytes())
         old = self._cell(n.pos)
@@ -677,6 +718,7 @@ class World:
             self.grid.setdefault(new, []).append(n)
         n.busy_until = time.time() + ms / 1000
         self.broadcast_npc(n, pkt)
+        return True
 
     # ---------- visibility ----------
     def update_view(self, p):

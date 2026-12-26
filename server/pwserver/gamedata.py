@@ -68,6 +68,7 @@ class MonsterTempl:
     mdmg_high: int = 0
     armor: int = 0                  # evasion (1.2.6 name: armor)
     magic_defences: tuple = (0, 0, 0, 0, 0)     # metal, wood, water, fire, earth
+    habitat: int = 0                # where it lives: 0 ground, 1 water, 2 air (MONSTER_ESSENCE +0x344)
 
 
 @dataclass
@@ -124,7 +125,8 @@ class GameData:
                 aggro_time=f(0x340) or 15.0, faction=g(0x88) & 0xffffffff, monster_faction=g(0x8c) & 0xffffffff,
                 ask_help=g(0x334) & 0xffffffff, can_help=g(0x338) & 0xffffffff, patrol_mode=g(0x348),
                 stand_mode=g(0x34c), skill=g(0x324), skill_level=g(0x328), mdmg_low=g(0x31c), mdmg_high=g(0x320),
-                armor=g(0x2e0), magic_defences=struct.unpack_from('<5i', r, 0x2ac))
+                armor=g(0x2e0), magic_defences=struct.unpack_from('<5i', r, 0x2ac),
+                habitat=g(0x344))
         self.npcs = {}
         off, cnt = offsets[NPC_LIST]
         for k in range(cnt):
