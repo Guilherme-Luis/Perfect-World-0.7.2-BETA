@@ -5,7 +5,7 @@
 !/.gitignore
 !/README.md
 !/Comandos.md
-!/IniciarJogo.bat
+!/IniciarInstalador.bat
 !/IniciarServidor.bat
 !/RestaurarClienteOriginal.bat
 !/requirements-tools.txt

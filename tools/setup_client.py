@@ -12,7 +12,7 @@ The server name must stay short: the server selection window rebuilds each row w
 swprintf(wchar_t buf[20], L"%s\t%s\t???", name, L"<ping>ms") (elementclient.exe 0x4f6380), so
 name + ping text + 6 characters must fit in 20. A longer name ("Servidor Local", 14) overflows that stack
 buffer and the client crashes as soon as the list is opened.
-The game must be started with the argument  game:pw  (as its launcher does), see IniciarJogo.bat.
+The game must be started with the argument  game:pw  (as its launcher does), see tools/abrir_jogo.bat.
 
 usage: python tools/setup_client.py [client folder]      (default: ./pw-2005)
 """

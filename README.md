@@ -38,28 +38,27 @@
 2. Download **`完美世界公测客户端.zip`** from the [Google Drive link](https://drive.google.com/file/d/1FxkhdD93X7wQbbEgwUC-Slxqo_dqaJ_c/view)
    and place it in the repository folder. Alternatively, place the three extracted CD folders
    **`PW_DISK1`**, **`PW_DISK2`** and **`PW_DISK3`** there. The ZIP must contain `PW_DISK1/data1.cab`.
-3. Double-click **`IniciarJogo.bat`** ("start game"). On the first run it:
+3. Double-click **`IniciarInstalador.bat`** (step 1 of 2, "installer"). It:
    - installs the client into `pw-2005` directly from the ZIP or CD folders, without running the 2005 installer
-     and without extracting the ZIP first (`tools/install_client.py`). It typically takes about **40 seconds**;
+     and without extracting the ZIP first (`tools/install_client.py`). It typically takes about **40 seconds**,
+     and only happens the first time;
    - verifies all 1,232 installed files against the SHA-256 list in
-     [`tools/client_0.7.2_build1137.sha256`](tools/client_0.7.2_build1137.sha256);
+     [`tools/client_0.7.2_build1137.sha256`](tools/client_0.7.2_build1137.sha256) (on later runs it only
+     verifies them);
    - prepares the client for the local server and configures **windowed mode at 1024×768**
-     (`tools/setup_client.py`, see [Changes made to the client](#changes-made-to-the-client));
-   - opens the server in its own window and starts the game.
-
-   You can run the file verification again at any time, without reinstalling the client:
-   ```
-   py -3 tools\install_client.py --verify
-   ```
-4. On the beta notice click **确定** (OK). The server "Local" is already selected.
-5. Type any user name and password and click **进入游戏** (enter game): the account is created on the spot (the
+     (`tools/setup_client.py`, see [Changes made to the client](#changes-made-to-the-client)).
+4. Double-click **`IniciarServidor.bat`** (step 2 of 2, "server"). It starts the server in its window (port
+   **29000**) and opens the game as soon as the server is ready. Keep that window open while playing. If the
+   server is already running, it only opens the game; if the game is already open, it does nothing.
+5. On the beta notice click **确定** (OK). The server "Local" is already selected.
+6. Type any user name and password and click **进入游戏** (enter game): the account is created on the spot (the
    server accepts any password). Create a character with **创建角色**, type a name, **确定**, then **进入游戏**.
 
 The client is started as `elementclient.exe game:pw`, the argument its original launcher passes; started without
 it, the game only says "请运行Launcher来启动游戏" (please start the game from the Launcher). The executable itself
 is not modified.
 
-To start only the server, use `IniciarServidor.bat` (with `-v` it logs every packet). Accounts, characters,
+`IniciarServidor.bat -v` logs every packet. Accounts, characters,
 positions and interface settings are stored in `server/data/pw.db` (SQLite, created on the first run).
 
 New characters start at their race's birth point, read from the class table (`clsconfig`) of the 1.2.6 server
@@ -173,8 +172,8 @@ The server and the client only use 0.7.2 files and the tables already generated 
 
 ```
 ./
-├─ IniciarJogo.bat            prepares the client, starts the server and the game
-├─ IniciarServidor.bat        server only (-v = log every packet)
+├─ IniciarInstalador.bat      step 1: installs, verifies and prepares the client
+├─ IniciarServidor.bat        step 2: starts the server and opens the game (-v = log every packet)
 ├─ RestaurarClienteOriginal.bat  undoes the changes made to the client
 ├─ requirements-tools.txt     dependencies of the reverse-engineering tools (optional)
 ├─ server/                    server (Python 3, standard library only)
@@ -192,6 +191,7 @@ The server and the client only use 0.7.2 files and the tables already generated 
 │  ├─ data/*.json               derived tables (positions, rules, skills, water, ores, addons)
 │  └─ tests/fake_client.py      scripted test client
 ├─ tools/
+│  ├─ abrir_jogo.bat            opens the game once the server listens (used by IniciarServidor.bat)
 │  ├─ install_client.py         installs the client from its zip/CDs (and --verify checks an installed one)
 │  ├─ client_0.7.2_build1137.sha256   SHA-256 of every file of the original client
 │  ├─ setup_client.py           prepares the 0.7.2 client for the local server
